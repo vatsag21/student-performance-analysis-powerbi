@@ -1,0 +1,6088 @@
+[{
+  "_id": {
+    "$oid": "6928677a0a0dbd870d0fe833"
+  },
+  "username": "Tushar Gupta",
+  "role": "Teacher",
+  "firstname": "Tushar",
+  "lastname": "Gupta",
+  "password": "$2b$10$HNNO9O.9c.phjTNG6xlyQO5FCHN83PZqBZHFTrS7K6YjsGd9jqGDe",
+  "email": "guptatushar1909@gmail.com",
+  "mobile": "9910618531",
+  "dateofbirth": "",
+  "gender": "male",
+  "profilePic": "",
+  "school": "584118",
+  "followers": 70,
+  "following": 80,
+  "community": [
+    "0"
+  ],
+  "club": [
+    "0"
+  ],
+  "mentor": [],
+  "status": "Approved",
+  "createdAt": {
+    "$date": "2025-11-27T15:00:10.828Z"
+  },
+  "updatedAt": {
+    "$date": "2025-12-21T07:44:49.540Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "692c34c7356e2f4e26f40988"
+  },
+  "username": "priyanshu pal pal",
+  "role": "Student",
+  "firstname": "priyanshu pal",
+  "lastname": "pal",
+  "password": "$2b$10$UIKyaIoE.E3CfUmru2.9G.X.2o6SZHY6rRGFjXvp2naniJ0aPa5H.",
+  "email": "priyanshupal43@gmail.com",
+  "mobile": "7903443289",
+  "dateofbirth": "",
+  "gender": "male",
+  "profilePic": "",
+  "school": "584118",
+  "followers": 0,
+  "following": 0,
+  "community": [],
+  "club": [],
+  "mentor": [],
+  "status": "Approved",
+  "createdAt": {
+    "$date": "2025-11-30T12:12:55.782Z"
+  },
+  "updatedAt": {
+    "$date": "2025-12-21T07:08:31.367Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "69415a45356e2f4e26f409ca"
+  },
+  "username": "Tommy shelby",
+  "role": "Student",
+  "firstname": "Tommy",
+  "lastname": "shelby",
+  "password": "$2b$10$tQens9nruBbQ.dzEoQa7F.AFCC.wtcMIo49ppfsEblQkc0rYtncaC",
+  "email": "blinderpeecky@gmail.com",
+  "mobile": "9101010101",
+  "dateofbirth": "",
+  "gender": "male",
+  "profilePic": "",
+  "school": "474269",
+  "followers": 0,
+  "following": 0,
+  "community": [],
+  "club": [],
+  "mentor": [],
+  "status": "Approved",
+  "createdAt": {
+    "$date": "2025-12-16T13:10:29.902Z"
+  },
+  "updatedAt": {
+    "$date": "2025-12-21T07:34:47.286Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6947a3c4356e2f4e26f40b03"
+  },
+  "username": "Manju  Gupta",
+  "role": "Student",
+  "firstname": "Manju ",
+  "lastname": "Gupta",
+  "password": "$2b$10$tJ8b6Ws7/NoL2yi2/4NbaOgnW3vWaXpeloYsRIJhaxXwmlCcwcMrG",
+  "email": "emailtushar1910@gmail.com",
+  "mobile": "9910618531",
+  "dateofbirth": "",
+  "gender": "female",
+  "profilePic": "",
+  "school": "",
+  "followers": 0,
+  "following": 0,
+  "community": [],
+  "club": [],
+  "mentor": [],
+  "status": "Intial",
+  "createdAt": {
+    "$date": "2025-12-21T07:37:40.187Z"
+  },
+  "updatedAt": {
+    "$date": "2025-12-21T07:37:40.187Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6947a42e356e2f4e26f40b24"
+  },
+  "username": "Vastal Kumar",
+  "role": "Teacher",
+  "firstname": "Vastal",
+  "lastname": "Kumar",
+  "password": "$2b$10$uEVtjJs4TY1ktBO.R345H.Ey1FqhMrcy1omEBjnyyPcBEwGG0zIk2",
+  "email": "agvast21@gmail.com",
+  "mobile": "9335211131",
+  "dateofbirth": "",
+  "gender": "male",
+  "profilePic": "",
+  "school": "474269",
+  "followers": 0,
+  "following": 0,
+  "community": [],
+  "club": [],
+  "mentor": [],
+  "status": "Requested",
+  "createdAt": {
+    "$date": "2025-12-21T07:39:26.390Z"
+  },
+  "updatedAt": {
+    "$date": "2025-12-21T07:40:32.079Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6947a4ba356e2f4e26f40b2d"
+  },
+  "username": "Jitesh Kumar",
+  "role": "Teacher",
+  "firstname": "Jitesh",
+  "lastname": "Kumar",
+  "password": "$2b$10$xSuUhoCeNTcER/Z0eoijvOQfoyckgVWr6NcKgxkQ3XN5dxcZDKXgu",
+  "email": "dgvb@gmail.com",
+  "mobile": "8081974478",
+  "dateofbirth": "",
+  "gender": "male",
+  "profilePic": "",
+  "school": "",
+  "followers": 0,
+  "following": 0,
+  "community": [],
+  "club": [],
+  "mentor": [],
+  "status": "Intial",
+  "createdAt": {
+    "$date": "2025-12-21T07:41:46.985Z"
+  },
+  "updatedAt": {
+    "$date": "2025-12-21T07:41:46.985Z"
+  },
+  "__v": 0
+},
+{
+  "_id": "70000000000000000000001",
+  "username": "AaravSharma",
+  "role": "Student",
+  "firstname": "Aarav",
+  "lastname": "Sharma",
+  "password": "$2b$10$XXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXX",
+  "email": "aarav1@student.com",
+  "mobile": "9000000001",
+  "gender": "male",
+  "school": 584118,
+  "class": "X",
+  "section": "D",
+  "community": [],
+  "club": [],
+  "mentor": [],
+  "status": "Approved",
+  "attendance": [
+    {
+      "date": 1,
+      "month": "October",
+      "status": "P"
+    },
+    {
+      "date": 2,
+      "month": "October",
+      "status": "A"
+    },
+    {
+      "date": 1,
+      "month": "November",
+      "status": "P"
+    },
+    {
+      "date": 2,
+      "month": "November",
+      "status": "P"
+    },
+    {
+      "date": 3,
+      "month": "November",
+      "status": "A"
+    },
+    {
+      "date": 1,
+      "month": "December",
+      "status": "P"
+    },
+    {
+      "date": 2,
+      "month": "December",
+      "status": "H"
+    },
+    {
+      "date": 3,
+      "month": "December",
+      "status": "H"
+    },
+    {
+      "date": 4,
+      "month": "December",
+      "status": "A"
+    },
+    {
+      "date": 1,
+      "month": "January",
+      "status": "A"
+    },
+    {
+      "date": 2,
+      "month": "January",
+      "status": "P"
+    },
+    {
+      "date": 3,
+      "month": "January",
+      "status": "P"
+    },
+    {
+      "date": 1,
+      "month": "February",
+      "status": "A"
+    },
+    {
+      "date": 2,
+      "month": "February",
+      "status": "P"
+    }
+  ],
+  "certificates": [
+    {
+      "name": "English Olympiad",
+      "type": "C",
+      "subject": "Computer",
+      "date": "2025-6-17"
+    },
+    {
+      "name": "English Olympiad",
+      "type": "A",
+      "subject": "Mathmatics",
+      "date": "2025-7-15"
+    },
+    {
+      "name": "English Olympiad",
+      "type": "B",
+      "subject": "Mathmatics",
+      "date": "2025-3-20"
+    },
+    {
+      "name": "English Olympiad",
+      "type": "B",
+      "subject": "Computer",
+      "date": "2025-11-2"
+    },
+    {
+      "name": "English Olympiad",
+      "type": "C",
+      "subject": "Science",
+      "date": "2025-6-4"
+    }
+  ],
+  "awards": [
+    {
+      "name": "Football Winner",
+      "field": "Sports",
+      "date": "2025-10-24"
+    },
+    {
+      "name": "Clean Campus",
+      "field": "Sports",
+      "date": "2025-5-26"
+    },
+    {
+      "name": "Robotics Expo",
+      "field": "Technology",
+      "date": "2025-7-26"
+    },
+    {
+      "name": "Cricket Champion",
+      "field": "Sports",
+      "date": "2025-1-17"
+    }
+  ],
+  "marks": [
+    {
+      "subject": "English",
+      "marks_obtained": 66,
+      "total_marks": 100,
+      "type": "Unit II",
+      "percentage": 66
+    },
+    {
+      "subject": "English",
+      "marks_obtained": 79,
+      "total_marks": 100,
+      "type": "Unit III",
+      "percentage": 79
+    },
+    {
+      "subject": "English",
+      "marks_obtained": 87,
+      "total_marks": 100,
+      "type": "Half Semester",
+      "percentage": 87
+    },
+    {
+      "subject": "Hindi",
+      "marks_obtained": 95,
+      "total_marks": 100,
+      "type": "Unit III",
+      "percentage": 95
+    },
+    {
+      "subject": "Hindi",
+      "marks_obtained": 78,
+      "total_marks": 100,
+      "type": "Final Year",
+      "percentage": 78
+    },
+    {
+      "subject": "Hindi",
+      "marks_obtained": 95,
+      "total_marks": 100,
+      "type": "Unit I",
+      "percentage": 95
+    },
+    {
+      "subject": "Mathmatics",
+      "marks_obtained": 76,
+      "total_marks": 100,
+      "type": "Final Year",
+      "percentage": 76
+    },
+    {
+      "subject": "Mathmatics",
+      "marks_obtained": 96,
+      "total_marks": 100,
+      "type": "Unit III",
+      "percentage": 96
+    },
+    {
+      "subject": "Mathmatics",
+      "marks_obtained": 71,
+      "total_marks": 100,
+      "type": "Unit II",
+      "percentage": 71
+    },
+    {
+      "subject": "Science",
+      "marks_obtained": 77,
+      "total_marks": 100,
+      "type": "Unit III",
+      "percentage": 77
+    },
+    {
+      "subject": "Science",
+      "marks_obtained": 100,
+      "total_marks": 100,
+      "type": "Final Year",
+      "percentage": 100
+    },
+    {
+      "subject": "Science",
+      "marks_obtained": 68,
+      "total_marks": 100,
+      "type": "Unit I",
+      "percentage": 68
+    },
+    {
+      "subject": "Social Science",
+      "marks_obtained": 93,
+      "total_marks": 100,
+      "type": "Unit II",
+      "percentage": 93
+    },
+    {
+      "subject": "Social Science",
+      "marks_obtained": 59,
+      "total_marks": 100,
+      "type": "Unit III",
+      "percentage": 59
+    },
+    {
+      "subject": "Social Science",
+      "marks_obtained": 87,
+      "total_marks": 100,
+      "type": "Unit III",
+      "percentage": 87
+    },
+    {
+      "subject": "Computer",
+      "marks_obtained": 100,
+      "total_marks": 100,
+      "type": "Unit I",
+      "percentage": 100
+    },
+    {
+      "subject": "Computer",
+      "marks_obtained": 58,
+      "total_marks": 100,
+      "type": "Final Year",
+      "percentage": 58
+    },
+    {
+      "subject": "Computer",
+      "marks_obtained": 78,
+      "total_marks": 100,
+      "type": "Final Year",
+      "percentage": 78
+    }
+  ]
+},
+{
+  "_id": "70000000000000000000002",
+  "username": "RiyaVerma",
+  "role": "Student",
+  "firstname": "Riya",
+  "lastname": "Verma",
+  "password": "$2b$10$XXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXX",
+  "email": "riya2@student.com",
+  "mobile": "9000000002",
+  "gender": "female",
+  "school": 603986,
+  "class": "IX",
+  "section": "B",
+  "community": [],
+  "club": [],
+  "mentor": [],
+  "status": "Approved",
+  "attendance": [
+    {
+      "date": 1,
+      "month": "October",
+      "status": "H"
+    },
+    {
+      "date": 2,
+      "month": "October",
+      "status": "P"
+    },
+    {
+      "date": 3,
+      "month": "October",
+      "status": "A"
+    },
+    {
+      "date": 1,
+      "month": "November",
+      "status": "P"
+    },
+    {
+      "date": 2,
+      "month": "November",
+      "status": "H"
+    },
+    {
+      "date": 1,
+      "month": "December",
+      "status": "P"
+    },
+    {
+      "date": 2,
+      "month": "December",
+      "status": "A"
+    },
+    {
+      "date": 3,
+      "month": "December",
+      "status": "A"
+    },
+    {
+      "date": 4,
+      "month": "December",
+      "status": "H"
+    },
+    {
+      "date": 5,
+      "month": "December",
+      "status": "A"
+    },
+    {
+      "date": 6,
+      "month": "December",
+      "status": "A"
+    },
+    {
+      "date": 1,
+      "month": "January",
+      "status": "P"
+    },
+    {
+      "date": 2,
+      "month": "January",
+      "status": "A"
+    },
+    {
+      "date": 3,
+      "month": "January",
+      "status": "H"
+    },
+    {
+      "date": 4,
+      "month": "January",
+      "status": "H"
+    },
+    {
+      "date": 5,
+      "month": "January",
+      "status": "P"
+    },
+    {
+      "date": 1,
+      "month": "February",
+      "status": "P"
+    },
+    {
+      "date": 2,
+      "month": "February",
+      "status": "H"
+    }
+  ],
+  "certificates": [
+    {
+      "name": "Social Project",
+      "type": "B",
+      "subject": "Hindi",
+      "date": "2025-1-10"
+    },
+    {
+      "name": "English Olympiad",
+      "type": "A",
+      "subject": "English",
+      "date": "2025-8-12"
+    },
+    {
+      "name": "Science Fair",
+      "type": "A",
+      "subject": "Hindi",
+      "date": "2025-7-26"
+    },
+    {
+      "name": "Computer Workshop",
+      "type": "B",
+      "subject": "Science",
+      "date": "2025-7-4"
+    },
+    {
+      "name": "Science Fair",
+      "type": "C",
+      "subject": "English",
+      "date": "2025-2-18"
+    }
+  ],
+  "awards": [
+    {
+      "name": "Science Fair",
+      "field": "Technology",
+      "date": "2025-10-12"
+    },
+    {
+      "name": "Science Fair",
+      "field": "Nature",
+      "date": "2025-1-6"
+    },
+    {
+      "name": "Football Winner",
+      "field": "Sports",
+      "date": "2025-3-18"
+    },
+    {
+      "name": "Tech Innovation",
+      "field": "Nature",
+      "date": "2025-3-28"
+    }
+  ],
+  "marks": [
+    {
+      "subject": "English",
+      "marks_obtained": 52,
+      "total_marks": 100,
+      "type": "Unit II",
+      "percentage": 52
+    },
+    {
+      "subject": "English",
+      "marks_obtained": 89,
+      "total_marks": 100,
+      "type": "Unit I",
+      "percentage": 89
+    },
+    {
+      "subject": "English",
+      "marks_obtained": 52,
+      "total_marks": 100,
+      "type": "Half Semester",
+      "percentage": 52
+    },
+    {
+      "subject": "Hindi",
+      "marks_obtained": 96,
+      "total_marks": 100,
+      "type": "Final Year",
+      "percentage": 96
+    },
+    {
+      "subject": "Hindi",
+      "marks_obtained": 71,
+      "total_marks": 100,
+      "type": "Unit II",
+      "percentage": 71
+    },
+    {
+      "subject": "Hindi",
+      "marks_obtained": 97,
+      "total_marks": 100,
+      "type": "Unit II",
+      "percentage": 97
+    },
+    {
+      "subject": "Mathmatics",
+      "marks_obtained": 81,
+      "total_marks": 100,
+      "type": "Final Year",
+      "percentage": 81
+    },
+    {
+      "subject": "Mathmatics",
+      "marks_obtained": 56,
+      "total_marks": 100,
+      "type": "Half Semester",
+      "percentage": 56
+    },
+    {
+      "subject": "Mathmatics",
+      "marks_obtained": 70,
+      "total_marks": 100,
+      "type": "Unit I",
+      "percentage": 70
+    },
+    {
+      "subject": "Science",
+      "marks_obtained": 60,
+      "total_marks": 100,
+      "type": "Final Year",
+      "percentage": 60
+    },
+    {
+      "subject": "Science",
+      "marks_obtained": 97,
+      "total_marks": 100,
+      "type": "Unit I",
+      "percentage": 97
+    },
+    {
+      "subject": "Science",
+      "marks_obtained": 74,
+      "total_marks": 100,
+      "type": "Unit I",
+      "percentage": 74
+    },
+    {
+      "subject": "Social Science",
+      "marks_obtained": 100,
+      "total_marks": 100,
+      "type": "Unit I",
+      "percentage": 100
+    },
+    {
+      "subject": "Social Science",
+      "marks_obtained": 56,
+      "total_marks": 100,
+      "type": "Half Semester",
+      "percentage": 56
+    },
+    {
+      "subject": "Social Science",
+      "marks_obtained": 64,
+      "total_marks": 100,
+      "type": "Unit III",
+      "percentage": 64
+    },
+    {
+      "subject": "Computer",
+      "marks_obtained": 90,
+      "total_marks": 100,
+      "type": "Half Semester",
+      "percentage": 90
+    },
+    {
+      "subject": "Computer",
+      "marks_obtained": 56,
+      "total_marks": 100,
+      "type": "Final Year",
+      "percentage": 56
+    },
+    {
+      "subject": "Computer",
+      "marks_obtained": 50,
+      "total_marks": 100,
+      "type": "Half Semester",
+      "percentage": 50
+    }
+  ]
+},
+{
+  "_id": "70000000000000000000003",
+  "username": "VivaanSingh",
+  "role": "Student",
+  "firstname": "Vivaan",
+  "lastname": "Singh",
+  "password": "$2b$10$XXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXX",
+  "email": "vivaan3@student.com",
+  "mobile": "9000000003",
+  "gender": "female",
+  "school": 467785,
+  "class": "X",
+  "section": "D",
+  "community": [],
+  "club": [],
+  "mentor": [],
+  "status": "Approved",
+  "attendance": [
+    {
+      "date": 1,
+      "month": "October",
+      "status": "H"
+    },
+    {
+      "date": 2,
+      "month": "October",
+      "status": "H"
+    },
+    {
+      "date": 3,
+      "month": "October",
+      "status": "A"
+    },
+    {
+      "date": 1,
+      "month": "November",
+      "status": "A"
+    },
+    {
+      "date": 2,
+      "month": "November",
+      "status": "A"
+    },
+    {
+      "date": 3,
+      "month": "November",
+      "status": "P"
+    },
+    {
+      "date": 4,
+      "month": "November",
+      "status": "H"
+    },
+    {
+      "date": 1,
+      "month": "December",
+      "status": "A"
+    },
+    {
+      "date": 2,
+      "month": "December",
+      "status": "A"
+    },
+    {
+      "date": 3,
+      "month": "December",
+      "status": "H"
+    },
+    {
+      "date": 4,
+      "month": "December",
+      "status": "H"
+    },
+    {
+      "date": 5,
+      "month": "December",
+      "status": "A"
+    },
+    {
+      "date": 6,
+      "month": "December",
+      "status": "H"
+    },
+    {
+      "date": 1,
+      "month": "January",
+      "status": "P"
+    },
+    {
+      "date": 2,
+      "month": "January",
+      "status": "P"
+    },
+    {
+      "date": 1,
+      "month": "February",
+      "status": "P"
+    },
+    {
+      "date": 2,
+      "month": "February",
+      "status": "P"
+    },
+    {
+      "date": 3,
+      "month": "February",
+      "status": "H"
+    },
+    {
+      "date": 4,
+      "month": "February",
+      "status": "P"
+    },
+    {
+      "date": 5,
+      "month": "February",
+      "status": "P"
+    },
+    {
+      "date": 6,
+      "month": "February",
+      "status": "P"
+    }
+  ],
+  "certificates": [
+    {
+      "name": "Computer Workshop",
+      "type": "B",
+      "subject": "Social Science",
+      "date": "2025-2-8"
+    },
+    {
+      "name": "Social Project",
+      "type": "C",
+      "subject": "Hindi",
+      "date": "2025-10-17"
+    },
+    {
+      "name": "Computer Workshop",
+      "type": "B",
+      "subject": "Social Science",
+      "date": "2025-3-3"
+    },
+    {
+      "name": "Social Project",
+      "type": "C",
+      "subject": "Social Science",
+      "date": "2025-9-8"
+    },
+    {
+      "name": "Math Genius",
+      "type": "C",
+      "subject": "Mathmatics",
+      "date": "2025-5-13"
+    }
+  ],
+  "awards": [
+    {
+      "name": "Clean Campus",
+      "field": "Technology",
+      "date": "2025-6-2"
+    },
+    {
+      "name": "Science Fair",
+      "field": "Sports",
+      "date": "2025-6-19"
+    },
+    {
+      "name": "Tech Innovation",
+      "field": "Technology",
+      "date": "2025-9-3"
+    },
+    {
+      "name": "Cricket Champion",
+      "field": "Technology",
+      "date": "2025-2-3"
+    }
+  ],
+  "marks": [
+    {
+      "subject": "English",
+      "marks_obtained": 58,
+      "total_marks": 100,
+      "type": "Unit I",
+      "percentage": 58
+    },
+    {
+      "subject": "English",
+      "marks_obtained": 94,
+      "total_marks": 100,
+      "type": "Final Year",
+      "percentage": 94
+    },
+    {
+      "subject": "English",
+      "marks_obtained": 70,
+      "total_marks": 100,
+      "type": "Unit III",
+      "percentage": 70
+    },
+    {
+      "subject": "Hindi",
+      "marks_obtained": 73,
+      "total_marks": 100,
+      "type": "Half Semester",
+      "percentage": 73
+    },
+    {
+      "subject": "Hindi",
+      "marks_obtained": 75,
+      "total_marks": 100,
+      "type": "Unit II",
+      "percentage": 75
+    },
+    {
+      "subject": "Hindi",
+      "marks_obtained": 74,
+      "total_marks": 100,
+      "type": "Unit III",
+      "percentage": 74
+    },
+    {
+      "subject": "Mathmatics",
+      "marks_obtained": 94,
+      "total_marks": 100,
+      "type": "Unit III",
+      "percentage": 94
+    },
+    {
+      "subject": "Mathmatics",
+      "marks_obtained": 55,
+      "total_marks": 100,
+      "type": "Unit II",
+      "percentage": 55
+    },
+    {
+      "subject": "Mathmatics",
+      "marks_obtained": 87,
+      "total_marks": 100,
+      "type": "Final Year",
+      "percentage": 87
+    },
+    {
+      "subject": "Science",
+      "marks_obtained": 77,
+      "total_marks": 100,
+      "type": "Unit III",
+      "percentage": 77
+    },
+    {
+      "subject": "Science",
+      "marks_obtained": 90,
+      "total_marks": 100,
+      "type": "Final Year",
+      "percentage": 90
+    },
+    {
+      "subject": "Science",
+      "marks_obtained": 51,
+      "total_marks": 100,
+      "type": "Unit II",
+      "percentage": 51
+    },
+    {
+      "subject": "Social Science",
+      "marks_obtained": 51,
+      "total_marks": 100,
+      "type": "Unit III",
+      "percentage": 51
+    },
+    {
+      "subject": "Social Science",
+      "marks_obtained": 100,
+      "total_marks": 100,
+      "type": "Half Semester",
+      "percentage": 100
+    },
+    {
+      "subject": "Social Science",
+      "marks_obtained": 51,
+      "total_marks": 100,
+      "type": "Unit III",
+      "percentage": 51
+    },
+    {
+      "subject": "Computer",
+      "marks_obtained": 54,
+      "total_marks": 100,
+      "type": "Half Semester",
+      "percentage": 54
+    },
+    {
+      "subject": "Computer",
+      "marks_obtained": 59,
+      "total_marks": 100,
+      "type": "Half Semester",
+      "percentage": 59
+    },
+    {
+      "subject": "Computer",
+      "marks_obtained": 52,
+      "total_marks": 100,
+      "type": "Unit I",
+      "percentage": 52
+    }
+  ]
+},
+{
+  "_id": "70000000000000000000004",
+  "username": "AnanyaGupta",
+  "role": "Student",
+  "firstname": "Ananya",
+  "lastname": "Gupta",
+  "password": "$2b$10$XXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXX",
+  "email": "blinderpeecky@gmail.com",
+  "mobile": "9000000004",
+  "gender": "male",
+  "school": 263246,
+  "class": "IX",
+  "section": "B",
+  "community": [],
+  "club": [],
+  "mentor": [],
+  "status": "Approved",
+  "attendance": [
+    {
+      "date": 1,
+      "month": "October",
+      "status": "H"
+    },
+    {
+      "date": 2,
+      "month": "October",
+      "status": "H"
+    },
+    {
+      "date": 1,
+      "month": "November",
+      "status": "H"
+    },
+    {
+      "date": 2,
+      "month": "November",
+      "status": "P"
+    },
+    {
+      "date": 3,
+      "month": "November",
+      "status": "H"
+    },
+    {
+      "date": 4,
+      "month": "November",
+      "status": "H"
+    },
+    {
+      "date": 5,
+      "month": "November",
+      "status": "H"
+    },
+    {
+      "date": 1,
+      "month": "December",
+      "status": "P"
+    },
+    {
+      "date": 2,
+      "month": "December",
+      "status": "H"
+    },
+    {
+      "date": 3,
+      "month": "December",
+      "status": "P"
+    },
+    {
+      "date": 4,
+      "month": "December",
+      "status": "H"
+    },
+    {
+      "date": 1,
+      "month": "January",
+      "status": "P"
+    },
+    {
+      "date": 2,
+      "month": "January",
+      "status": "P"
+    },
+    {
+      "date": 3,
+      "month": "January",
+      "status": "P"
+    },
+    {
+      "date": 4,
+      "month": "January",
+      "status": "P"
+    },
+    {
+      "date": 5,
+      "month": "January",
+      "status": "H"
+    },
+    {
+      "date": 1,
+      "month": "February",
+      "status": "A"
+    },
+    {
+      "date": 2,
+      "month": "February",
+      "status": "H"
+    }
+  ],
+  "certificates": [
+    {
+      "name": "Science Fair",
+      "type": "A",
+      "subject": "Science",
+      "date": "2025-9-26"
+    },
+    {
+      "name": "Science Fair",
+      "type": "C",
+      "subject": "English",
+      "date": "2025-1-26"
+    },
+    {
+      "name": "Science Fair",
+      "type": "A",
+      "subject": "Science",
+      "date": "2025-4-19"
+    },
+    {
+      "name": "Science Fair",
+      "type": "C",
+      "subject": "Computer",
+      "date": "2025-1-9"
+    },
+    {
+      "name": "English Olympiad",
+      "type": "B",
+      "subject": "Computer",
+      "date": "2025-9-26"
+    }
+  ],
+  "awards": [
+    {
+      "name": "Clean Campus",
+      "field": "Technology",
+      "date": "2025-12-6"
+    },
+    {
+      "name": "Tree Plantation Drive",
+      "field": "Sports",
+      "date": "2025-2-17"
+    },
+    {
+      "name": "Tech Innovation",
+      "field": "Sports",
+      "date": "2025-9-3"
+    },
+    {
+      "name": "Tree Plantation Drive",
+      "field": "Technology",
+      "date": "2025-9-24"
+    }
+  ],
+  "marks": [
+    {
+      "subject": "English",
+      "marks_obtained": 88,
+      "total_marks": 100,
+      "type": "Unit III",
+      "percentage": 88
+    },
+    {
+      "subject": "English",
+      "marks_obtained": 87,
+      "total_marks": 100,
+      "type": "Unit II",
+      "percentage": 87
+    },
+    {
+      "subject": "English",
+      "marks_obtained": 90,
+      "total_marks": 100,
+      "type": "Unit III",
+      "percentage": 90
+    },
+    {
+      "subject": "Hindi",
+      "marks_obtained": 95,
+      "total_marks": 100,
+      "type": "Half Semester",
+      "percentage": 95
+    },
+    {
+      "subject": "Hindi",
+      "marks_obtained": 90,
+      "total_marks": 100,
+      "type": "Final Year",
+      "percentage": 90
+    },
+    {
+      "subject": "Hindi",
+      "marks_obtained": 79,
+      "total_marks": 100,
+      "type": "Unit II",
+      "percentage": 79
+    },
+    {
+      "subject": "Mathmatics",
+      "marks_obtained": 94,
+      "total_marks": 100,
+      "type": "Unit III",
+      "percentage": 94
+    },
+    {
+      "subject": "Mathmatics",
+      "marks_obtained": 79,
+      "total_marks": 100,
+      "type": "Half Semester",
+      "percentage": 79
+    },
+    {
+      "subject": "Mathmatics",
+      "marks_obtained": 63,
+      "total_marks": 100,
+      "type": "Unit II",
+      "percentage": 63
+    },
+    {
+      "subject": "Science",
+      "marks_obtained": 100,
+      "total_marks": 100,
+      "type": "Half Semester",
+      "percentage": 100
+    },
+    {
+      "subject": "Science",
+      "marks_obtained": 58,
+      "total_marks": 100,
+      "type": "Unit I",
+      "percentage": 58
+    },
+    {
+      "subject": "Science",
+      "marks_obtained": 55,
+      "total_marks": 100,
+      "type": "Half Semester",
+      "percentage": 55
+    },
+    {
+      "subject": "Social Science",
+      "marks_obtained": 64,
+      "total_marks": 100,
+      "type": "Unit II",
+      "percentage": 64
+    },
+    {
+      "subject": "Social Science",
+      "marks_obtained": 83,
+      "total_marks": 100,
+      "type": "Half Semester",
+      "percentage": 83
+    },
+    {
+      "subject": "Social Science",
+      "marks_obtained": 55,
+      "total_marks": 100,
+      "type": "Unit I",
+      "percentage": 55
+    },
+    {
+      "subject": "Computer",
+      "marks_obtained": 83,
+      "total_marks": 100,
+      "type": "Unit II",
+      "percentage": 83
+    },
+    {
+      "subject": "Computer",
+      "marks_obtained": 99,
+      "total_marks": 100,
+      "type": "Unit II",
+      "percentage": 99
+    },
+    {
+      "subject": "Computer",
+      "marks_obtained": 79,
+      "total_marks": 100,
+      "type": "Unit II",
+      "percentage": 79
+    }
+  ]
+},
+{
+  "_id": "70000000000000000000005",
+  "username": "IshaanPatel",
+  "role": "Student",
+  "firstname": "Ishaan",
+  "lastname": "Patel",
+  "password": "$2b$10$XXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXX",
+  "email": "ishaan5@student.com",
+  "mobile": "9000000005",
+  "gender": "female",
+  "school": 467785,
+  "class": "X",
+  "section": "D",
+  "community": [],
+  "club": [],
+  "mentor": [],
+  "status": "Approved",
+  "attendance": [
+    {
+      "date": 1,
+      "month": "October",
+      "status": "P"
+    },
+    {
+      "date": 2,
+      "month": "October",
+      "status": "A"
+    },
+    {
+      "date": 3,
+      "month": "October",
+      "status": "P"
+    },
+    {
+      "date": 4,
+      "month": "October",
+      "status": "H"
+    },
+    {
+      "date": 1,
+      "month": "November",
+      "status": "A"
+    },
+    {
+      "date": 2,
+      "month": "November",
+      "status": "A"
+    },
+    {
+      "date": 3,
+      "month": "November",
+      "status": "A"
+    },
+    {
+      "date": 1,
+      "month": "December",
+      "status": "H"
+    },
+    {
+      "date": 2,
+      "month": "December",
+      "status": "H"
+    },
+    {
+      "date": 3,
+      "month": "December",
+      "status": "H"
+    },
+    {
+      "date": 4,
+      "month": "December",
+      "status": "P"
+    },
+    {
+      "date": 5,
+      "month": "December",
+      "status": "P"
+    },
+    {
+      "date": 6,
+      "month": "December",
+      "status": "P"
+    },
+    {
+      "date": 1,
+      "month": "January",
+      "status": "A"
+    },
+    {
+      "date": 2,
+      "month": "January",
+      "status": "A"
+    },
+    {
+      "date": 3,
+      "month": "January",
+      "status": "H"
+    },
+    {
+      "date": 1,
+      "month": "February",
+      "status": "H"
+    },
+    {
+      "date": 2,
+      "month": "February",
+      "status": "A"
+    },
+    {
+      "date": 3,
+      "month": "February",
+      "status": "A"
+    },
+    {
+      "date": 4,
+      "month": "February",
+      "status": "A"
+    }
+  ],
+  "certificates": [
+    {
+      "name": "Math Genius",
+      "type": "C",
+      "subject": "Computer",
+      "date": "2025-3-14"
+    },
+    {
+      "name": "Science Fair",
+      "type": "A",
+      "subject": "Science",
+      "date": "2025-12-8"
+    },
+    {
+      "name": "Social Project",
+      "type": "A",
+      "subject": "Social Science",
+      "date": "2025-10-22"
+    },
+    {
+      "name": "English Olympiad",
+      "type": "C",
+      "subject": "Social Science",
+      "date": "2025-2-12"
+    },
+    {
+      "name": "Social Project",
+      "type": "C",
+      "subject": "Computer",
+      "date": "2025-4-13"
+    }
+  ],
+  "awards": [
+    {
+      "name": "Robotics Expo",
+      "field": "Technology",
+      "date": "2025-6-22"
+    },
+    {
+      "name": "Robotics Expo",
+      "field": "Nature",
+      "date": "2025-2-7"
+    },
+    {
+      "name": "Cricket Champion",
+      "field": "Technology",
+      "date": "2025-3-2"
+    },
+    {
+      "name": "Science Fair",
+      "field": "Sports",
+      "date": "2025-8-11"
+    }
+  ],
+  "marks": [
+    {
+      "subject": "English",
+      "marks_obtained": 64,
+      "total_marks": 100,
+      "type": "Final Year",
+      "percentage": 64
+    },
+    {
+      "subject": "English",
+      "marks_obtained": 64,
+      "total_marks": 100,
+      "type": "Unit III",
+      "percentage": 64
+    },
+    {
+      "subject": "English",
+      "marks_obtained": 65,
+      "total_marks": 100,
+      "type": "Final Year",
+      "percentage": 65
+    },
+    {
+      "subject": "Hindi",
+      "marks_obtained": 90,
+      "total_marks": 100,
+      "type": "Half Semester",
+      "percentage": 90
+    },
+    {
+      "subject": "Hindi",
+      "marks_obtained": 92,
+      "total_marks": 100,
+      "type": "Unit II",
+      "percentage": 92
+    },
+    {
+      "subject": "Hindi",
+      "marks_obtained": 57,
+      "total_marks": 100,
+      "type": "Unit III",
+      "percentage": 57
+    },
+    {
+      "subject": "Mathmatics",
+      "marks_obtained": 100,
+      "total_marks": 100,
+      "type": "Unit I",
+      "percentage": 100
+    },
+    {
+      "subject": "Mathmatics",
+      "marks_obtained": 53,
+      "total_marks": 100,
+      "type": "Half Semester",
+      "percentage": 53
+    },
+    {
+      "subject": "Mathmatics",
+      "marks_obtained": 71,
+      "total_marks": 100,
+      "type": "Unit III",
+      "percentage": 71
+    },
+    {
+      "subject": "Science",
+      "marks_obtained": 69,
+      "total_marks": 100,
+      "type": "Final Year",
+      "percentage": 69
+    },
+    {
+      "subject": "Science",
+      "marks_obtained": 61,
+      "total_marks": 100,
+      "type": "Unit I",
+      "percentage": 61
+    },
+    {
+      "subject": "Science",
+      "marks_obtained": 96,
+      "total_marks": 100,
+      "type": "Unit I",
+      "percentage": 96
+    },
+    {
+      "subject": "Social Science",
+      "marks_obtained": 96,
+      "total_marks": 100,
+      "type": "Unit III",
+      "percentage": 96
+    },
+    {
+      "subject": "Social Science",
+      "marks_obtained": 87,
+      "total_marks": 100,
+      "type": "Unit I",
+      "percentage": 87
+    },
+    {
+      "subject": "Social Science",
+      "marks_obtained": 63,
+      "total_marks": 100,
+      "type": "Final Year",
+      "percentage": 63
+    },
+    {
+      "subject": "Computer",
+      "marks_obtained": 91,
+      "total_marks": 100,
+      "type": "Unit III",
+      "percentage": 91
+    },
+    {
+      "subject": "Computer",
+      "marks_obtained": 51,
+      "total_marks": 100,
+      "type": "Unit II",
+      "percentage": 51
+    },
+    {
+      "subject": "Computer",
+      "marks_obtained": 98,
+      "total_marks": 100,
+      "type": "Half Semester",
+      "percentage": 98
+    }
+  ]
+},
+{
+  "_id": "70000000000000000000006",
+  "username": "DiyaMehta",
+  "role": "Student",
+  "firstname": "Diya",
+  "lastname": "Mehta",
+  "password": "$2b$10$XXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXX",
+  "email": "diya6@student.com",
+  "mobile": "9000000006",
+  "gender": "male",
+  "school": 603986,
+  "class": "X",
+  "section": "A",
+  "community": [],
+  "club": [],
+  "mentor": [],
+  "status": "Approved",
+  "attendance": [
+    {
+      "date": 1,
+      "month": "October",
+      "status": "A"
+    },
+    {
+      "date": 2,
+      "month": "October",
+      "status": "A"
+    },
+    {
+      "date": 3,
+      "month": "October",
+      "status": "P"
+    },
+    {
+      "date": 1,
+      "month": "November",
+      "status": "H"
+    },
+    {
+      "date": 2,
+      "month": "November",
+      "status": "P"
+    },
+    {
+      "date": 3,
+      "month": "November",
+      "status": "P"
+    },
+    {
+      "date": 4,
+      "month": "November",
+      "status": "H"
+    },
+    {
+      "date": 5,
+      "month": "November",
+      "status": "H"
+    },
+    {
+      "date": 6,
+      "month": "November",
+      "status": "P"
+    },
+    {
+      "date": 1,
+      "month": "December",
+      "status": "A"
+    },
+    {
+      "date": 2,
+      "month": "December",
+      "status": "A"
+    },
+    {
+      "date": 3,
+      "month": "December",
+      "status": "A"
+    },
+    {
+      "date": 4,
+      "month": "December",
+      "status": "H"
+    },
+    {
+      "date": 1,
+      "month": "January",
+      "status": "P"
+    },
+    {
+      "date": 2,
+      "month": "January",
+      "status": "H"
+    },
+    {
+      "date": 3,
+      "month": "January",
+      "status": "H"
+    },
+    {
+      "date": 4,
+      "month": "January",
+      "status": "P"
+    },
+    {
+      "date": 5,
+      "month": "January",
+      "status": "P"
+    },
+    {
+      "date": 1,
+      "month": "February",
+      "status": "P"
+    },
+    {
+      "date": 2,
+      "month": "February",
+      "status": "H"
+    },
+    {
+      "date": 3,
+      "month": "February",
+      "status": "H"
+    }
+  ],
+  "certificates": [
+    {
+      "name": "Science Fair",
+      "type": "A",
+      "subject": "Hindi",
+      "date": "2025-10-1"
+    },
+    {
+      "name": "Computer Workshop",
+      "type": "A",
+      "subject": "English",
+      "date": "2025-6-25"
+    },
+    {
+      "name": "Math Genius",
+      "type": "C",
+      "subject": "Computer",
+      "date": "2025-10-8"
+    },
+    {
+      "name": "Science Fair",
+      "type": "A",
+      "subject": "Computer",
+      "date": "2025-2-6"
+    },
+    {
+      "name": "Science Fair",
+      "type": "A",
+      "subject": "Mathmatics",
+      "date": "2025-5-20"
+    }
+  ],
+  "awards": [
+    {
+      "name": "Football Winner",
+      "field": "Technology",
+      "date": "2025-2-28"
+    },
+    {
+      "name": "Tree Plantation Drive",
+      "field": "Technology",
+      "date": "2025-9-27"
+    },
+    {
+      "name": "Cricket Champion",
+      "field": "Sports",
+      "date": "2025-4-13"
+    },
+    {
+      "name": "Cricket Champion",
+      "field": "Technology",
+      "date": "2025-5-18"
+    }
+  ],
+  "marks": [
+    {
+      "subject": "English",
+      "marks_obtained": 76,
+      "total_marks": 100,
+      "type": "Unit II",
+      "percentage": 76
+    },
+    {
+      "subject": "English",
+      "marks_obtained": 58,
+      "total_marks": 100,
+      "type": "Final Year",
+      "percentage": 58
+    },
+    {
+      "subject": "English",
+      "marks_obtained": 94,
+      "total_marks": 100,
+      "type": "Final Year",
+      "percentage": 94
+    },
+    {
+      "subject": "Hindi",
+      "marks_obtained": 88,
+      "total_marks": 100,
+      "type": "Final Year",
+      "percentage": 88
+    },
+    {
+      "subject": "Hindi",
+      "marks_obtained": 72,
+      "total_marks": 100,
+      "type": "Unit III",
+      "percentage": 72
+    },
+    {
+      "subject": "Hindi",
+      "marks_obtained": 100,
+      "total_marks": 100,
+      "type": "Unit II",
+      "percentage": 100
+    },
+    {
+      "subject": "Mathmatics",
+      "marks_obtained": 91,
+      "total_marks": 100,
+      "type": "Unit III",
+      "percentage": 91
+    },
+    {
+      "subject": "Mathmatics",
+      "marks_obtained": 52,
+      "total_marks": 100,
+      "type": "Unit II",
+      "percentage": 52
+    },
+    {
+      "subject": "Mathmatics",
+      "marks_obtained": 99,
+      "total_marks": 100,
+      "type": "Unit I",
+      "percentage": 99
+    },
+    {
+      "subject": "Science",
+      "marks_obtained": 95,
+      "total_marks": 100,
+      "type": "Final Year",
+      "percentage": 95
+    },
+    {
+      "subject": "Science",
+      "marks_obtained": 66,
+      "total_marks": 100,
+      "type": "Unit I",
+      "percentage": 66
+    },
+    {
+      "subject": "Science",
+      "marks_obtained": 89,
+      "total_marks": 100,
+      "type": "Unit III",
+      "percentage": 89
+    },
+    {
+      "subject": "Social Science",
+      "marks_obtained": 67,
+      "total_marks": 100,
+      "type": "Final Year",
+      "percentage": 67
+    },
+    {
+      "subject": "Social Science",
+      "marks_obtained": 82,
+      "total_marks": 100,
+      "type": "Unit III",
+      "percentage": 82
+    },
+    {
+      "subject": "Social Science",
+      "marks_obtained": 81,
+      "total_marks": 100,
+      "type": "Half Semester",
+      "percentage": 81
+    },
+    {
+      "subject": "Computer",
+      "marks_obtained": 95,
+      "total_marks": 100,
+      "type": "Unit II",
+      "percentage": 95
+    },
+    {
+      "subject": "Computer",
+      "marks_obtained": 52,
+      "total_marks": 100,
+      "type": "Unit I",
+      "percentage": 52
+    },
+    {
+      "subject": "Computer",
+      "marks_obtained": 50,
+      "total_marks": 100,
+      "type": "Half Semester",
+      "percentage": 50
+    }
+  ]
+},
+{
+  "_id": "70000000000000000000007",
+  "username": "KrishnaKumar",
+  "role": "Student",
+  "firstname": "Krishna",
+  "lastname": "Kumar",
+  "password": "$2b$10$XXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXX",
+  "email": "krishna7@student.com",
+  "mobile": "9000000007",
+  "gender": "male",
+  "school": 263246,
+  "class": "IX",
+  "section": "C",
+  "community": [],
+  "club": [],
+  "mentor": [],
+  "status": "Approved",
+  "attendance": [
+    {
+      "date": 1,
+      "month": "October",
+      "status": "H"
+    },
+    {
+      "date": 2,
+      "month": "October",
+      "status": "P"
+    },
+    {
+      "date": 3,
+      "month": "October",
+      "status": "H"
+    },
+    {
+      "date": 1,
+      "month": "November",
+      "status": "P"
+    },
+    {
+      "date": 2,
+      "month": "November",
+      "status": "P"
+    },
+    {
+      "date": 3,
+      "month": "November",
+      "status": "P"
+    },
+    {
+      "date": 1,
+      "month": "December",
+      "status": "A"
+    },
+    {
+      "date": 2,
+      "month": "December",
+      "status": "P"
+    },
+    {
+      "date": 3,
+      "month": "December",
+      "status": "H"
+    },
+    {
+      "date": 4,
+      "month": "December",
+      "status": "H"
+    },
+    {
+      "date": 5,
+      "month": "December",
+      "status": "P"
+    },
+    {
+      "date": 1,
+      "month": "January",
+      "status": "A"
+    },
+    {
+      "date": 2,
+      "month": "January",
+      "status": "H"
+    },
+    {
+      "date": 3,
+      "month": "January",
+      "status": "P"
+    },
+    {
+      "date": 4,
+      "month": "January",
+      "status": "P"
+    },
+    {
+      "date": 5,
+      "month": "January",
+      "status": "A"
+    },
+    {
+      "date": 1,
+      "month": "February",
+      "status": "P"
+    },
+    {
+      "date": 2,
+      "month": "February",
+      "status": "H"
+    },
+    {
+      "date": 3,
+      "month": "February",
+      "status": "P"
+    },
+    {
+      "date": 4,
+      "month": "February",
+      "status": "P"
+    }
+  ],
+  "certificates": [
+    {
+      "name": "Math Genius",
+      "type": "B",
+      "subject": "Social Science",
+      "date": "2025-7-7"
+    },
+    {
+      "name": "English Olympiad",
+      "type": "C",
+      "subject": "Science",
+      "date": "2025-5-7"
+    },
+    {
+      "name": "English Olympiad",
+      "type": "B",
+      "subject": "Computer",
+      "date": "2025-10-15"
+    },
+    {
+      "name": "English Olympiad",
+      "type": "C",
+      "subject": "Science",
+      "date": "2025-8-14"
+    },
+    {
+      "name": "Math Genius",
+      "type": "B",
+      "subject": "Hindi",
+      "date": "2025-4-12"
+    }
+  ],
+  "awards": [
+    {
+      "name": "Science Fair",
+      "field": "Sports",
+      "date": "2025-9-4"
+    },
+    {
+      "name": "Clean Campus",
+      "field": "Sports",
+      "date": "2025-1-13"
+    },
+    {
+      "name": "Robotics Expo",
+      "field": "Technology",
+      "date": "2025-2-24"
+    },
+    {
+      "name": "Football Winner",
+      "field": "Technology",
+      "date": "2025-5-5"
+    }
+  ],
+  "marks": [
+    {
+      "subject": "English",
+      "marks_obtained": 98,
+      "total_marks": 100,
+      "type": "Unit I",
+      "percentage": 98
+    },
+    {
+      "subject": "English",
+      "marks_obtained": 95,
+      "total_marks": 100,
+      "type": "Final Year",
+      "percentage": 95
+    },
+    {
+      "subject": "English",
+      "marks_obtained": 80,
+      "total_marks": 100,
+      "type": "Unit II",
+      "percentage": 80
+    },
+    {
+      "subject": "Hindi",
+      "marks_obtained": 75,
+      "total_marks": 100,
+      "type": "Unit I",
+      "percentage": 75
+    },
+    {
+      "subject": "Hindi",
+      "marks_obtained": 71,
+      "total_marks": 100,
+      "type": "Final Year",
+      "percentage": 71
+    },
+    {
+      "subject": "Hindi",
+      "marks_obtained": 54,
+      "total_marks": 100,
+      "type": "Final Year",
+      "percentage": 54
+    },
+    {
+      "subject": "Mathmatics",
+      "marks_obtained": 95,
+      "total_marks": 100,
+      "type": "Unit I",
+      "percentage": 95
+    },
+    {
+      "subject": "Mathmatics",
+      "marks_obtained": 57,
+      "total_marks": 100,
+      "type": "Unit I",
+      "percentage": 57
+    },
+    {
+      "subject": "Mathmatics",
+      "marks_obtained": 79,
+      "total_marks": 100,
+      "type": "Final Year",
+      "percentage": 79
+    },
+    {
+      "subject": "Science",
+      "marks_obtained": 97,
+      "total_marks": 100,
+      "type": "Unit III",
+      "percentage": 97
+    },
+    {
+      "subject": "Science",
+      "marks_obtained": 97,
+      "total_marks": 100,
+      "type": "Final Year",
+      "percentage": 97
+    },
+    {
+      "subject": "Science",
+      "marks_obtained": 73,
+      "total_marks": 100,
+      "type": "Unit II",
+      "percentage": 73
+    },
+    {
+      "subject": "Social Science",
+      "marks_obtained": 82,
+      "total_marks": 100,
+      "type": "Half Semester",
+      "percentage": 82
+    },
+    {
+      "subject": "Social Science",
+      "marks_obtained": 79,
+      "total_marks": 100,
+      "type": "Unit I",
+      "percentage": 79
+    },
+    {
+      "subject": "Social Science",
+      "marks_obtained": 76,
+      "total_marks": 100,
+      "type": "Unit II",
+      "percentage": 76
+    },
+    {
+      "subject": "Computer",
+      "marks_obtained": 94,
+      "total_marks": 100,
+      "type": "Unit I",
+      "percentage": 94
+    },
+    {
+      "subject": "Computer",
+      "marks_obtained": 53,
+      "total_marks": 100,
+      "type": "Final Year",
+      "percentage": 53
+    },
+    {
+      "subject": "Computer",
+      "marks_obtained": 50,
+      "total_marks": 100,
+      "type": "Half Semester",
+      "percentage": 50
+    }
+  ]
+},
+{
+  "_id": "70000000000000000000008",
+  "username": "SaanviReddy",
+  "role": "Student",
+  "firstname": "Saanvi",
+  "lastname": "Reddy",
+  "password": "$2b$10$XXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXX",
+  "email": "saanvi8@student.com",
+  "mobile": "9000000008",
+  "gender": "female",
+  "school": 263246,
+  "class": "IX",
+  "section": "C",
+  "community": [],
+  "club": [],
+  "mentor": [],
+  "status": "Approved",
+  "attendance": [
+    {
+      "date": 1,
+      "month": "October",
+      "status": "H"
+    },
+    {
+      "date": 2,
+      "month": "October",
+      "status": "A"
+    },
+    {
+      "date": 3,
+      "month": "October",
+      "status": "H"
+    },
+    {
+      "date": 4,
+      "month": "October",
+      "status": "H"
+    },
+    {
+      "date": 1,
+      "month": "November",
+      "status": "H"
+    },
+    {
+      "date": 2,
+      "month": "November",
+      "status": "H"
+    },
+    {
+      "date": 1,
+      "month": "December",
+      "status": "P"
+    },
+    {
+      "date": 2,
+      "month": "December",
+      "status": "H"
+    },
+    {
+      "date": 1,
+      "month": "January",
+      "status": "H"
+    },
+    {
+      "date": 2,
+      "month": "January",
+      "status": "P"
+    },
+    {
+      "date": 3,
+      "month": "January",
+      "status": "P"
+    },
+    {
+      "date": 1,
+      "month": "February",
+      "status": "A"
+    },
+    {
+      "date": 2,
+      "month": "February",
+      "status": "P"
+    },
+    {
+      "date": 3,
+      "month": "February",
+      "status": "H"
+    },
+    {
+      "date": 4,
+      "month": "February",
+      "status": "H"
+    },
+    {
+      "date": 5,
+      "month": "February",
+      "status": "A"
+    }
+  ],
+  "certificates": [
+    {
+      "name": "Computer Workshop",
+      "type": "A",
+      "subject": "Computer",
+      "date": "2025-12-5"
+    },
+    {
+      "name": "English Olympiad",
+      "type": "B",
+      "subject": "Mathmatics",
+      "date": "2025-12-15"
+    },
+    {
+      "name": "Computer Workshop",
+      "type": "B",
+      "subject": "Hindi",
+      "date": "2025-4-19"
+    },
+    {
+      "name": "Computer Workshop",
+      "type": "A",
+      "subject": "Social Science",
+      "date": "2025-10-7"
+    },
+    {
+      "name": "English Olympiad",
+      "type": "A",
+      "subject": "Science",
+      "date": "2025-2-20"
+    }
+  ],
+  "awards": [
+    {
+      "name": "Cricket Champion",
+      "field": "Technology",
+      "date": "2025-3-2"
+    },
+    {
+      "name": "Tech Innovation",
+      "field": "Sports",
+      "date": "2025-12-15"
+    },
+    {
+      "name": "Science Fair",
+      "field": "Nature",
+      "date": "2025-3-17"
+    },
+    {
+      "name": "Cricket Champion",
+      "field": "Sports",
+      "date": "2025-1-18"
+    }
+  ],
+  "marks": [
+    {
+      "subject": "English",
+      "marks_obtained": 87,
+      "total_marks": 100,
+      "type": "Final Year",
+      "percentage": 87
+    },
+    {
+      "subject": "English",
+      "marks_obtained": 100,
+      "total_marks": 100,
+      "type": "Half Semester",
+      "percentage": 100
+    },
+    {
+      "subject": "English",
+      "marks_obtained": 72,
+      "total_marks": 100,
+      "type": "Half Semester",
+      "percentage": 72
+    },
+    {
+      "subject": "Hindi",
+      "marks_obtained": 53,
+      "total_marks": 100,
+      "type": "Unit II",
+      "percentage": 53
+    },
+    {
+      "subject": "Hindi",
+      "marks_obtained": 62,
+      "total_marks": 100,
+      "type": "Unit II",
+      "percentage": 62
+    },
+    {
+      "subject": "Hindi",
+      "marks_obtained": 87,
+      "total_marks": 100,
+      "type": "Unit II",
+      "percentage": 87
+    },
+    {
+      "subject": "Mathmatics",
+      "marks_obtained": 89,
+      "total_marks": 100,
+      "type": "Unit III",
+      "percentage": 89
+    },
+    {
+      "subject": "Mathmatics",
+      "marks_obtained": 95,
+      "total_marks": 100,
+      "type": "Unit III",
+      "percentage": 95
+    },
+    {
+      "subject": "Mathmatics",
+      "marks_obtained": 57,
+      "total_marks": 100,
+      "type": "Unit III",
+      "percentage": 57
+    },
+    {
+      "subject": "Science",
+      "marks_obtained": 86,
+      "total_marks": 100,
+      "type": "Final Year",
+      "percentage": 86
+    },
+    {
+      "subject": "Science",
+      "marks_obtained": 83,
+      "total_marks": 100,
+      "type": "Unit II",
+      "percentage": 83
+    },
+    {
+      "subject": "Science",
+      "marks_obtained": 90,
+      "total_marks": 100,
+      "type": "Unit III",
+      "percentage": 90
+    },
+    {
+      "subject": "Social Science",
+      "marks_obtained": 84,
+      "total_marks": 100,
+      "type": "Unit III",
+      "percentage": 84
+    },
+    {
+      "subject": "Social Science",
+      "marks_obtained": 71,
+      "total_marks": 100,
+      "type": "Unit III",
+      "percentage": 71
+    },
+    {
+      "subject": "Social Science",
+      "marks_obtained": 56,
+      "total_marks": 100,
+      "type": "Unit II",
+      "percentage": 56
+    },
+    {
+      "subject": "Computer",
+      "marks_obtained": 99,
+      "total_marks": 100,
+      "type": "Half Semester",
+      "percentage": 99
+    },
+    {
+      "subject": "Computer",
+      "marks_obtained": 58,
+      "total_marks": 100,
+      "type": "Half Semester",
+      "percentage": 58
+    },
+    {
+      "subject": "Computer",
+      "marks_obtained": 75,
+      "total_marks": 100,
+      "type": "Unit I",
+      "percentage": 75
+    }
+  ]
+},
+{
+  "_id": "70000000000000000000009",
+  "username": "ArjunChowdhury",
+  "role": "Student",
+  "firstname": "Arjun",
+  "lastname": "Chowdhury",
+  "password": "$2b$10$XXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXX",
+  "email": "arjun9@student.com",
+  "mobile": "9000000009",
+  "gender": "female",
+  "school": 584118,
+  "class": "X",
+  "section": "D",
+  "community": [],
+  "club": [],
+  "mentor": [],
+  "status": "Approved",
+  "attendance": [
+    {
+      "date": 1,
+      "month": "October",
+      "status": "H"
+    },
+    {
+      "date": 2,
+      "month": "October",
+      "status": "P"
+    },
+    {
+      "date": 3,
+      "month": "October",
+      "status": "P"
+    },
+    {
+      "date": 1,
+      "month": "November",
+      "status": "P"
+    },
+    {
+      "date": 2,
+      "month": "November",
+      "status": "P"
+    },
+    {
+      "date": 3,
+      "month": "November",
+      "status": "A"
+    },
+    {
+      "date": 1,
+      "month": "December",
+      "status": "H"
+    },
+    {
+      "date": 2,
+      "month": "December",
+      "status": "H"
+    },
+    {
+      "date": 3,
+      "month": "December",
+      "status": "P"
+    },
+    {
+      "date": 4,
+      "month": "December",
+      "status": "P"
+    },
+    {
+      "date": 1,
+      "month": "January",
+      "status": "P"
+    },
+    {
+      "date": 2,
+      "month": "January",
+      "status": "A"
+    },
+    {
+      "date": 3,
+      "month": "January",
+      "status": "A"
+    },
+    {
+      "date": 4,
+      "month": "January",
+      "status": "H"
+    },
+    {
+      "date": 5,
+      "month": "January",
+      "status": "P"
+    },
+    {
+      "date": 1,
+      "month": "February",
+      "status": "H"
+    },
+    {
+      "date": 2,
+      "month": "February",
+      "status": "H"
+    },
+    {
+      "date": 3,
+      "month": "February",
+      "status": "P"
+    },
+    {
+      "date": 4,
+      "month": "February",
+      "status": "P"
+    },
+    {
+      "date": 5,
+      "month": "February",
+      "status": "P"
+    },
+    {
+      "date": 6,
+      "month": "February",
+      "status": "P"
+    }
+  ],
+  "certificates": [
+    {
+      "name": "Math Genius",
+      "type": "B",
+      "subject": "Hindi",
+      "date": "2025-9-26"
+    },
+    {
+      "name": "Math Genius",
+      "type": "A",
+      "subject": "Social Science",
+      "date": "2025-2-13"
+    },
+    {
+      "name": "Science Fair",
+      "type": "C",
+      "subject": "Hindi",
+      "date": "2025-6-16"
+    },
+    {
+      "name": "Computer Workshop",
+      "type": "C",
+      "subject": "Science",
+      "date": "2025-9-14"
+    },
+    {
+      "name": "English Olympiad",
+      "type": "C",
+      "subject": "Mathmatics",
+      "date": "2025-3-15"
+    }
+  ],
+  "awards": [
+    {
+      "name": "Science Fair",
+      "field": "Technology",
+      "date": "2025-1-19"
+    },
+    {
+      "name": "Clean Campus",
+      "field": "Technology",
+      "date": "2025-1-4"
+    },
+    {
+      "name": "Tree Plantation Drive",
+      "field": "Sports",
+      "date": "2025-3-14"
+    },
+    {
+      "name": "Football Winner",
+      "field": "Technology",
+      "date": "2025-7-10"
+    }
+  ],
+  "marks": [
+    {
+      "subject": "English",
+      "marks_obtained": 53,
+      "total_marks": 100,
+      "type": "Unit I",
+      "percentage": 53
+    },
+    {
+      "subject": "English",
+      "marks_obtained": 84,
+      "total_marks": 100,
+      "type": "Unit III",
+      "percentage": 84
+    },
+    {
+      "subject": "English",
+      "marks_obtained": 89,
+      "total_marks": 100,
+      "type": "Unit II",
+      "percentage": 89
+    },
+    {
+      "subject": "Hindi",
+      "marks_obtained": 95,
+      "total_marks": 100,
+      "type": "Half Semester",
+      "percentage": 95
+    },
+    {
+      "subject": "Hindi",
+      "marks_obtained": 50,
+      "total_marks": 100,
+      "type": "Unit II",
+      "percentage": 50
+    },
+    {
+      "subject": "Hindi",
+      "marks_obtained": 77,
+      "total_marks": 100,
+      "type": "Unit I",
+      "percentage": 77
+    },
+    {
+      "subject": "Mathmatics",
+      "marks_obtained": 64,
+      "total_marks": 100,
+      "type": "Unit I",
+      "percentage": 64
+    },
+    {
+      "subject": "Mathmatics",
+      "marks_obtained": 54,
+      "total_marks": 100,
+      "type": "Final Year",
+      "percentage": 54
+    },
+    {
+      "subject": "Mathmatics",
+      "marks_obtained": 70,
+      "total_marks": 100,
+      "type": "Unit II",
+      "percentage": 70
+    },
+    {
+      "subject": "Science",
+      "marks_obtained": 95,
+      "total_marks": 100,
+      "type": "Unit I",
+      "percentage": 95
+    },
+    {
+      "subject": "Science",
+      "marks_obtained": 80,
+      "total_marks": 100,
+      "type": "Unit II",
+      "percentage": 80
+    },
+    {
+      "subject": "Science",
+      "marks_obtained": 98,
+      "total_marks": 100,
+      "type": "Unit I",
+      "percentage": 98
+    },
+    {
+      "subject": "Social Science",
+      "marks_obtained": 74,
+      "total_marks": 100,
+      "type": "Final Year",
+      "percentage": 74
+    },
+    {
+      "subject": "Social Science",
+      "marks_obtained": 73,
+      "total_marks": 100,
+      "type": "Unit I",
+      "percentage": 73
+    },
+    {
+      "subject": "Social Science",
+      "marks_obtained": 58,
+      "total_marks": 100,
+      "type": "Final Year",
+      "percentage": 58
+    },
+    {
+      "subject": "Computer",
+      "marks_obtained": 65,
+      "total_marks": 100,
+      "type": "Unit I",
+      "percentage": 65
+    },
+    {
+      "subject": "Computer",
+      "marks_obtained": 62,
+      "total_marks": 100,
+      "type": "Half Semester",
+      "percentage": 62
+    },
+    {
+      "subject": "Computer",
+      "marks_obtained": 53,
+      "total_marks": 100,
+      "type": "Half Semester",
+      "percentage": 53
+    }
+  ]
+},
+{
+  "_id": "70000000000000000000010",
+  "username": "MeeraBose",
+  "role": "Student",
+  "firstname": "Meera",
+  "lastname": "Bose",
+  "password": "$2b$10$XXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXX",
+  "email": "meera10@student.com",
+  "mobile": "9000000010",
+  "gender": "male",
+  "school": 474269,
+  "class": "IX",
+  "section": "D",
+  "community": [],
+  "club": [],
+  "mentor": [],
+  "status": "Approved",
+  "attendance": [
+    {
+      "date": 1,
+      "month": "October",
+      "status": "P"
+    },
+    {
+      "date": 2,
+      "month": "October",
+      "status": "A"
+    },
+    {
+      "date": 3,
+      "month": "October",
+      "status": "P"
+    },
+    {
+      "date": 4,
+      "month": "October",
+      "status": "A"
+    },
+    {
+      "date": 1,
+      "month": "November",
+      "status": "A"
+    },
+    {
+      "date": 2,
+      "month": "November",
+      "status": "A"
+    },
+    {
+      "date": 3,
+      "month": "November",
+      "status": "H"
+    },
+    {
+      "date": 4,
+      "month": "November",
+      "status": "A"
+    },
+    {
+      "date": 1,
+      "month": "December",
+      "status": "A"
+    },
+    {
+      "date": 2,
+      "month": "December",
+      "status": "A"
+    },
+    {
+      "date": 3,
+      "month": "December",
+      "status": "A"
+    },
+    {
+      "date": 4,
+      "month": "December",
+      "status": "A"
+    },
+    {
+      "date": 5,
+      "month": "December",
+      "status": "H"
+    },
+    {
+      "date": 1,
+      "month": "January",
+      "status": "P"
+    },
+    {
+      "date": 2,
+      "month": "January",
+      "status": "H"
+    },
+    {
+      "date": 3,
+      "month": "January",
+      "status": "H"
+    },
+    {
+      "date": 1,
+      "month": "February",
+      "status": "A"
+    },
+    {
+      "date": 2,
+      "month": "February",
+      "status": "A"
+    },
+    {
+      "date": 3,
+      "month": "February",
+      "status": "A"
+    }
+  ],
+  "certificates": [
+    {
+      "name": "Science Fair",
+      "type": "C",
+      "subject": "Social Science",
+      "date": "2025-8-8"
+    },
+    {
+      "name": "Science Fair",
+      "type": "A",
+      "subject": "Hindi",
+      "date": "2025-2-12"
+    },
+    {
+      "name": "Social Project",
+      "type": "B",
+      "subject": "Hindi",
+      "date": "2025-11-7"
+    },
+    {
+      "name": "Social Project",
+      "type": "A",
+      "subject": "Mathmatics",
+      "date": "2025-2-24"
+    },
+    {
+      "name": "Science Fair",
+      "type": "A",
+      "subject": "Social Science",
+      "date": "2025-5-13"
+    }
+  ],
+  "awards": [
+    {
+      "name": "Cricket Champion",
+      "field": "Nature",
+      "date": "2025-11-27"
+    },
+    {
+      "name": "Tree Plantation Drive",
+      "field": "Technology",
+      "date": "2025-8-15"
+    },
+    {
+      "name": "Clean Campus",
+      "field": "Sports",
+      "date": "2025-9-6"
+    },
+    {
+      "name": "Robotics Expo",
+      "field": "Technology",
+      "date": "2025-11-22"
+    }
+  ],
+  "marks": [
+    {
+      "subject": "English",
+      "marks_obtained": 78,
+      "total_marks": 100,
+      "type": "Unit III",
+      "percentage": 78
+    },
+    {
+      "subject": "English",
+      "marks_obtained": 62,
+      "total_marks": 100,
+      "type": "Unit I",
+      "percentage": 62
+    },
+    {
+      "subject": "English",
+      "marks_obtained": 80,
+      "total_marks": 100,
+      "type": "Unit II",
+      "percentage": 80
+    },
+    {
+      "subject": "Hindi",
+      "marks_obtained": 83,
+      "total_marks": 100,
+      "type": "Unit III",
+      "percentage": 83
+    },
+    {
+      "subject": "Hindi",
+      "marks_obtained": 50,
+      "total_marks": 100,
+      "type": "Half Semester",
+      "percentage": 50
+    },
+    {
+      "subject": "Hindi",
+      "marks_obtained": 93,
+      "total_marks": 100,
+      "type": "Unit III",
+      "percentage": 93
+    },
+    {
+      "subject": "Mathmatics",
+      "marks_obtained": 62,
+      "total_marks": 100,
+      "type": "Unit II",
+      "percentage": 62
+    },
+    {
+      "subject": "Mathmatics",
+      "marks_obtained": 89,
+      "total_marks": 100,
+      "type": "Unit III",
+      "percentage": 89
+    },
+    {
+      "subject": "Mathmatics",
+      "marks_obtained": 63,
+      "total_marks": 100,
+      "type": "Unit II",
+      "percentage": 63
+    },
+    {
+      "subject": "Science",
+      "marks_obtained": 93,
+      "total_marks": 100,
+      "type": "Unit III",
+      "percentage": 93
+    },
+    {
+      "subject": "Science",
+      "marks_obtained": 54,
+      "total_marks": 100,
+      "type": "Unit I",
+      "percentage": 54
+    },
+    {
+      "subject": "Science",
+      "marks_obtained": 64,
+      "total_marks": 100,
+      "type": "Half Semester",
+      "percentage": 64
+    },
+    {
+      "subject": "Social Science",
+      "marks_obtained": 55,
+      "total_marks": 100,
+      "type": "Unit I",
+      "percentage": 55
+    },
+    {
+      "subject": "Social Science",
+      "marks_obtained": 100,
+      "total_marks": 100,
+      "type": "Final Year",
+      "percentage": 100
+    },
+    {
+      "subject": "Social Science",
+      "marks_obtained": 85,
+      "total_marks": 100,
+      "type": "Half Semester",
+      "percentage": 85
+    },
+    {
+      "subject": "Computer",
+      "marks_obtained": 83,
+      "total_marks": 100,
+      "type": "Half Semester",
+      "percentage": 83
+    },
+    {
+      "subject": "Computer",
+      "marks_obtained": 81,
+      "total_marks": 100,
+      "type": "Final Year",
+      "percentage": 81
+    },
+    {
+      "subject": "Computer",
+      "marks_obtained": 69,
+      "total_marks": 100,
+      "type": "Unit II",
+      "percentage": 69
+    }
+  ]
+},
+{
+  "_id": "70000000000000000000011",
+  "username": "RohanDas",
+  "role": "Student",
+  "firstname": "Rohan",
+  "lastname": "Das",
+  "password": "$2b$10$XXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXX",
+  "email": "rohan11@student.com",
+  "mobile": "9000000011",
+  "gender": "male",
+  "school": 584118,
+  "class": "IX",
+  "section": "C",
+  "community": [],
+  "club": [],
+  "mentor": [],
+  "status": "Approved",
+  "attendance": [
+    {
+      "date": 1,
+      "month": "October",
+      "status": "A"
+    },
+    {
+      "date": 2,
+      "month": "October",
+      "status": "A"
+    },
+    {
+      "date": 3,
+      "month": "October",
+      "status": "P"
+    },
+    {
+      "date": 4,
+      "month": "October",
+      "status": "P"
+    },
+    {
+      "date": 1,
+      "month": "November",
+      "status": "P"
+    },
+    {
+      "date": 2,
+      "month": "November",
+      "status": "A"
+    },
+    {
+      "date": 3,
+      "month": "November",
+      "status": "A"
+    },
+    {
+      "date": 4,
+      "month": "November",
+      "status": "H"
+    },
+    {
+      "date": 1,
+      "month": "December",
+      "status": "H"
+    },
+    {
+      "date": 2,
+      "month": "December",
+      "status": "H"
+    },
+    {
+      "date": 3,
+      "month": "December",
+      "status": "A"
+    },
+    {
+      "date": 4,
+      "month": "December",
+      "status": "A"
+    },
+    {
+      "date": 5,
+      "month": "December",
+      "status": "H"
+    },
+    {
+      "date": 6,
+      "month": "December",
+      "status": "H"
+    },
+    {
+      "date": 1,
+      "month": "January",
+      "status": "A"
+    },
+    {
+      "date": 2,
+      "month": "January",
+      "status": "P"
+    },
+    {
+      "date": 3,
+      "month": "January",
+      "status": "H"
+    },
+    {
+      "date": 4,
+      "month": "January",
+      "status": "P"
+    },
+    {
+      "date": 5,
+      "month": "January",
+      "status": "P"
+    },
+    {
+      "date": 1,
+      "month": "February",
+      "status": "P"
+    },
+    {
+      "date": 2,
+      "month": "February",
+      "status": "P"
+    },
+    {
+      "date": 3,
+      "month": "February",
+      "status": "A"
+    },
+    {
+      "date": 4,
+      "month": "February",
+      "status": "H"
+    },
+    {
+      "date": 5,
+      "month": "February",
+      "status": "P"
+    }
+  ],
+  "certificates": [
+    {
+      "name": "Computer Workshop",
+      "type": "A",
+      "subject": "Hindi",
+      "date": "2025-2-9"
+    },
+    {
+      "name": "English Olympiad",
+      "type": "A",
+      "subject": "Hindi",
+      "date": "2025-4-14"
+    },
+    {
+      "name": "English Olympiad",
+      "type": "B",
+      "subject": "English",
+      "date": "2025-10-18"
+    },
+    {
+      "name": "Science Fair",
+      "type": "A",
+      "subject": "Hindi",
+      "date": "2025-12-4"
+    },
+    {
+      "name": "Science Fair",
+      "type": "A",
+      "subject": "Mathmatics",
+      "date": "2025-12-16"
+    }
+  ],
+  "awards": [
+    {
+      "name": "Football Winner",
+      "field": "Sports",
+      "date": "2025-5-7"
+    },
+    {
+      "name": "Robotics Expo",
+      "field": "Sports",
+      "date": "2025-7-15"
+    },
+    {
+      "name": "Tech Innovation",
+      "field": "Sports",
+      "date": "2025-8-1"
+    },
+    {
+      "name": "Science Fair",
+      "field": "Nature",
+      "date": "2025-5-24"
+    }
+  ],
+  "marks": [
+    {
+      "subject": "English",
+      "marks_obtained": 51,
+      "total_marks": 100,
+      "type": "Final Year",
+      "percentage": 51
+    },
+    {
+      "subject": "English",
+      "marks_obtained": 66,
+      "total_marks": 100,
+      "type": "Unit I",
+      "percentage": 66
+    },
+    {
+      "subject": "English",
+      "marks_obtained": 83,
+      "total_marks": 100,
+      "type": "Unit I",
+      "percentage": 83
+    },
+    {
+      "subject": "Hindi",
+      "marks_obtained": 85,
+      "total_marks": 100,
+      "type": "Final Year",
+      "percentage": 85
+    },
+    {
+      "subject": "Hindi",
+      "marks_obtained": 83,
+      "total_marks": 100,
+      "type": "Unit III",
+      "percentage": 83
+    },
+    {
+      "subject": "Hindi",
+      "marks_obtained": 67,
+      "total_marks": 100,
+      "type": "Half Semester",
+      "percentage": 67
+    },
+    {
+      "subject": "Mathmatics",
+      "marks_obtained": 87,
+      "total_marks": 100,
+      "type": "Half Semester",
+      "percentage": 87
+    },
+    {
+      "subject": "Mathmatics",
+      "marks_obtained": 99,
+      "total_marks": 100,
+      "type": "Half Semester",
+      "percentage": 99
+    },
+    {
+      "subject": "Mathmatics",
+      "marks_obtained": 65,
+      "total_marks": 100,
+      "type": "Unit III",
+      "percentage": 65
+    },
+    {
+      "subject": "Science",
+      "marks_obtained": 93,
+      "total_marks": 100,
+      "type": "Final Year",
+      "percentage": 93
+    },
+    {
+      "subject": "Science",
+      "marks_obtained": 72,
+      "total_marks": 100,
+      "type": "Unit I",
+      "percentage": 72
+    },
+    {
+      "subject": "Science",
+      "marks_obtained": 71,
+      "total_marks": 100,
+      "type": "Half Semester",
+      "percentage": 71
+    },
+    {
+      "subject": "Social Science",
+      "marks_obtained": 77,
+      "total_marks": 100,
+      "type": "Unit I",
+      "percentage": 77
+    },
+    {
+      "subject": "Social Science",
+      "marks_obtained": 51,
+      "total_marks": 100,
+      "type": "Final Year",
+      "percentage": 51
+    },
+    {
+      "subject": "Social Science",
+      "marks_obtained": 52,
+      "total_marks": 100,
+      "type": "Unit III",
+      "percentage": 52
+    },
+    {
+      "subject": "Computer",
+      "marks_obtained": 82,
+      "total_marks": 100,
+      "type": "Unit III",
+      "percentage": 82
+    },
+    {
+      "subject": "Computer",
+      "marks_obtained": 70,
+      "total_marks": 100,
+      "type": "Final Year",
+      "percentage": 70
+    },
+    {
+      "subject": "Computer",
+      "marks_obtained": 83,
+      "total_marks": 100,
+      "type": "Final Year",
+      "percentage": 83
+    }
+  ]
+},
+{
+  "_id": "70000000000000000000012",
+  "username": "TanyaJain",
+  "role": "Student",
+  "firstname": "Tanya",
+  "lastname": "Jain",
+  "password": "$2b$10$XXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXX",
+  "email": "tanya12@student.com",
+  "mobile": "9000000012",
+  "gender": "male",
+  "school": 474269,
+  "class": "IX",
+  "section": "A",
+  "community": [],
+  "club": [],
+  "mentor": [],
+  "status": "Approved",
+  "attendance": [
+    {
+      "date": 1,
+      "month": "October",
+      "status": "H"
+    },
+    {
+      "date": 2,
+      "month": "October",
+      "status": "H"
+    },
+    {
+      "date": 1,
+      "month": "November",
+      "status": "A"
+    },
+    {
+      "date": 2,
+      "month": "November",
+      "status": "A"
+    },
+    {
+      "date": 3,
+      "month": "November",
+      "status": "A"
+    },
+    {
+      "date": 4,
+      "month": "November",
+      "status": "A"
+    },
+    {
+      "date": 1,
+      "month": "December",
+      "status": "P"
+    },
+    {
+      "date": 2,
+      "month": "December",
+      "status": "P"
+    },
+    {
+      "date": 1,
+      "month": "January",
+      "status": "P"
+    },
+    {
+      "date": 2,
+      "month": "January",
+      "status": "H"
+    },
+    {
+      "date": 3,
+      "month": "January",
+      "status": "P"
+    },
+    {
+      "date": 4,
+      "month": "January",
+      "status": "A"
+    },
+    {
+      "date": 1,
+      "month": "February",
+      "status": "A"
+    },
+    {
+      "date": 2,
+      "month": "February",
+      "status": "H"
+    },
+    {
+      "date": 3,
+      "month": "February",
+      "status": "H"
+    },
+    {
+      "date": 4,
+      "month": "February",
+      "status": "H"
+    },
+    {
+      "date": 5,
+      "month": "February",
+      "status": "P"
+    }
+  ],
+  "certificates": [
+    {
+      "name": "Computer Workshop",
+      "type": "B",
+      "subject": "Social Science",
+      "date": "2025-10-7"
+    },
+    {
+      "name": "English Olympiad",
+      "type": "C",
+      "subject": "Mathmatics",
+      "date": "2025-11-15"
+    },
+    {
+      "name": "Science Fair",
+      "type": "C",
+      "subject": "Hindi",
+      "date": "2025-3-14"
+    },
+    {
+      "name": "Science Fair",
+      "type": "A",
+      "subject": "Hindi",
+      "date": "2025-4-27"
+    },
+    {
+      "name": "Science Fair",
+      "type": "C",
+      "subject": "Mathmatics",
+      "date": "2025-9-18"
+    }
+  ],
+  "awards": [
+    {
+      "name": "Tree Plantation Drive",
+      "field": "Nature",
+      "date": "2025-3-4"
+    },
+    {
+      "name": "Tech Innovation",
+      "field": "Nature",
+      "date": "2025-11-14"
+    },
+    {
+      "name": "Clean Campus",
+      "field": "Technology",
+      "date": "2025-2-14"
+    },
+    {
+      "name": "Tree Plantation Drive",
+      "field": "Sports",
+      "date": "2025-6-26"
+    }
+  ],
+  "marks": [
+    {
+      "subject": "English",
+      "marks_obtained": 67,
+      "total_marks": 100,
+      "type": "Unit I",
+      "percentage": 67
+    },
+    {
+      "subject": "English",
+      "marks_obtained": 51,
+      "total_marks": 100,
+      "type": "Half Semester",
+      "percentage": 51
+    },
+    {
+      "subject": "English",
+      "marks_obtained": 70,
+      "total_marks": 100,
+      "type": "Unit I",
+      "percentage": 70
+    },
+    {
+      "subject": "Hindi",
+      "marks_obtained": 91,
+      "total_marks": 100,
+      "type": "Half Semester",
+      "percentage": 91
+    },
+    {
+      "subject": "Hindi",
+      "marks_obtained": 50,
+      "total_marks": 100,
+      "type": "Unit II",
+      "percentage": 50
+    },
+    {
+      "subject": "Hindi",
+      "marks_obtained": 75,
+      "total_marks": 100,
+      "type": "Unit II",
+      "percentage": 75
+    },
+    {
+      "subject": "Mathmatics",
+      "marks_obtained": 60,
+      "total_marks": 100,
+      "type": "Unit II",
+      "percentage": 60
+    },
+    {
+      "subject": "Mathmatics",
+      "marks_obtained": 64,
+      "total_marks": 100,
+      "type": "Unit II",
+      "percentage": 64
+    },
+    {
+      "subject": "Mathmatics",
+      "marks_obtained": 84,
+      "total_marks": 100,
+      "type": "Half Semester",
+      "percentage": 84
+    },
+    {
+      "subject": "Science",
+      "marks_obtained": 87,
+      "total_marks": 100,
+      "type": "Half Semester",
+      "percentage": 87
+    },
+    {
+      "subject": "Science",
+      "marks_obtained": 71,
+      "total_marks": 100,
+      "type": "Final Year",
+      "percentage": 71
+    },
+    {
+      "subject": "Science",
+      "marks_obtained": 59,
+      "total_marks": 100,
+      "type": "Half Semester",
+      "percentage": 59
+    },
+    {
+      "subject": "Social Science",
+      "marks_obtained": 76,
+      "total_marks": 100,
+      "type": "Unit II",
+      "percentage": 76
+    },
+    {
+      "subject": "Social Science",
+      "marks_obtained": 50,
+      "total_marks": 100,
+      "type": "Unit I",
+      "percentage": 50
+    },
+    {
+      "subject": "Social Science",
+      "marks_obtained": 75,
+      "total_marks": 100,
+      "type": "Unit III",
+      "percentage": 75
+    },
+    {
+      "subject": "Computer",
+      "marks_obtained": 92,
+      "total_marks": 100,
+      "type": "Unit I",
+      "percentage": 92
+    },
+    {
+      "subject": "Computer",
+      "marks_obtained": 62,
+      "total_marks": 100,
+      "type": "Unit I",
+      "percentage": 62
+    },
+    {
+      "subject": "Computer",
+      "marks_obtained": 59,
+      "total_marks": 100,
+      "type": "Final Year",
+      "percentage": 59
+    }
+  ]
+},
+{
+  "_id": "70000000000000000000013",
+  "username": "KartikKapoor",
+  "role": "Student",
+  "firstname": "Kartik",
+  "lastname": "Kapoor",
+  "password": "$2b$10$XXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXX",
+  "email": "kartik13@student.com",
+  "mobile": "9000000013",
+  "gender": "male",
+  "school": 467785,
+  "class": "X",
+  "section": "B",
+  "community": [],
+  "club": [],
+  "mentor": [],
+  "status": "Approved",
+  "attendance": [
+    {
+      "date": 1,
+      "month": "October",
+      "status": "A"
+    },
+    {
+      "date": 2,
+      "month": "October",
+      "status": "H"
+    },
+    {
+      "date": 3,
+      "month": "October",
+      "status": "A"
+    },
+    {
+      "date": 1,
+      "month": "November",
+      "status": "P"
+    },
+    {
+      "date": 2,
+      "month": "November",
+      "status": "P"
+    },
+    {
+      "date": 3,
+      "month": "November",
+      "status": "H"
+    },
+    {
+      "date": 4,
+      "month": "November",
+      "status": "A"
+    },
+    {
+      "date": 1,
+      "month": "December",
+      "status": "A"
+    },
+    {
+      "date": 2,
+      "month": "December",
+      "status": "A"
+    },
+    {
+      "date": 3,
+      "month": "December",
+      "status": "A"
+    },
+    {
+      "date": 4,
+      "month": "December",
+      "status": "A"
+    },
+    {
+      "date": 5,
+      "month": "December",
+      "status": "H"
+    },
+    {
+      "date": 6,
+      "month": "December",
+      "status": "P"
+    },
+    {
+      "date": 1,
+      "month": "January",
+      "status": "A"
+    },
+    {
+      "date": 2,
+      "month": "January",
+      "status": "P"
+    },
+    {
+      "date": 3,
+      "month": "January",
+      "status": "P"
+    },
+    {
+      "date": 4,
+      "month": "January",
+      "status": "A"
+    },
+    {
+      "date": 1,
+      "month": "February",
+      "status": "A"
+    },
+    {
+      "date": 2,
+      "month": "February",
+      "status": "H"
+    },
+    {
+      "date": 3,
+      "month": "February",
+      "status": "P"
+    },
+    {
+      "date": 4,
+      "month": "February",
+      "status": "P"
+    }
+  ],
+  "certificates": [
+    {
+      "name": "Math Genius",
+      "type": "C",
+      "subject": "Social Science",
+      "date": "2025-11-4"
+    },
+    {
+      "name": "English Olympiad",
+      "type": "C",
+      "subject": "Computer",
+      "date": "2025-3-16"
+    },
+    {
+      "name": "Math Genius",
+      "type": "A",
+      "subject": "Mathmatics",
+      "date": "2025-11-2"
+    },
+    {
+      "name": "Math Genius",
+      "type": "C",
+      "subject": "Mathmatics",
+      "date": "2025-7-5"
+    },
+    {
+      "name": "English Olympiad",
+      "type": "C",
+      "subject": "Hindi",
+      "date": "2025-12-11"
+    }
+  ],
+  "awards": [
+    {
+      "name": "Clean Campus",
+      "field": "Sports",
+      "date": "2025-5-5"
+    },
+    {
+      "name": "Clean Campus",
+      "field": "Sports",
+      "date": "2025-8-10"
+    },
+    {
+      "name": "Clean Campus",
+      "field": "Sports",
+      "date": "2025-7-18"
+    },
+    {
+      "name": "Tree Plantation Drive",
+      "field": "Technology",
+      "date": "2025-10-3"
+    }
+  ],
+  "marks": [
+    {
+      "subject": "English",
+      "marks_obtained": 52,
+      "total_marks": 100,
+      "type": "Unit I",
+      "percentage": 52
+    },
+    {
+      "subject": "English",
+      "marks_obtained": 57,
+      "total_marks": 100,
+      "type": "Half Semester",
+      "percentage": 57
+    },
+    {
+      "subject": "English",
+      "marks_obtained": 55,
+      "total_marks": 100,
+      "type": "Unit III",
+      "percentage": 55
+    },
+    {
+      "subject": "Hindi",
+      "marks_obtained": 52,
+      "total_marks": 100,
+      "type": "Unit III",
+      "percentage": 52
+    },
+    {
+      "subject": "Hindi",
+      "marks_obtained": 59,
+      "total_marks": 100,
+      "type": "Unit I",
+      "percentage": 59
+    },
+    {
+      "subject": "Hindi",
+      "marks_obtained": 69,
+      "total_marks": 100,
+      "type": "Unit II",
+      "percentage": 69
+    },
+    {
+      "subject": "Mathmatics",
+      "marks_obtained": 93,
+      "total_marks": 100,
+      "type": "Final Year",
+      "percentage": 93
+    },
+    {
+      "subject": "Mathmatics",
+      "marks_obtained": 81,
+      "total_marks": 100,
+      "type": "Half Semester",
+      "percentage": 81
+    },
+    {
+      "subject": "Mathmatics",
+      "marks_obtained": 72,
+      "total_marks": 100,
+      "type": "Half Semester",
+      "percentage": 72
+    },
+    {
+      "subject": "Science",
+      "marks_obtained": 96,
+      "total_marks": 100,
+      "type": "Final Year",
+      "percentage": 96
+    },
+    {
+      "subject": "Science",
+      "marks_obtained": 95,
+      "total_marks": 100,
+      "type": "Unit I",
+      "percentage": 95
+    },
+    {
+      "subject": "Science",
+      "marks_obtained": 78,
+      "total_marks": 100,
+      "type": "Unit III",
+      "percentage": 78
+    },
+    {
+      "subject": "Social Science",
+      "marks_obtained": 51,
+      "total_marks": 100,
+      "type": "Final Year",
+      "percentage": 51
+    },
+    {
+      "subject": "Social Science",
+      "marks_obtained": 70,
+      "total_marks": 100,
+      "type": "Unit II",
+      "percentage": 70
+    },
+    {
+      "subject": "Social Science",
+      "marks_obtained": 89,
+      "total_marks": 100,
+      "type": "Unit III",
+      "percentage": 89
+    },
+    {
+      "subject": "Computer",
+      "marks_obtained": 96,
+      "total_marks": 100,
+      "type": "Unit III",
+      "percentage": 96
+    },
+    {
+      "subject": "Computer",
+      "marks_obtained": 67,
+      "total_marks": 100,
+      "type": "Unit II",
+      "percentage": 67
+    },
+    {
+      "subject": "Computer",
+      "marks_obtained": 97,
+      "total_marks": 100,
+      "type": "Unit III",
+      "percentage": 97
+    }
+  ]
+},
+{
+  "_id": "70000000000000000000014",
+  "username": "NishaMalhotra",
+  "role": "Student",
+  "firstname": "Nisha",
+  "lastname": "Malhotra",
+  "password": "$2b$10$XXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXX",
+  "email": "nisha14@student.com",
+  "mobile": "9000000014",
+  "gender": "male",
+  "school": 474269,
+  "class": "X",
+  "section": "B",
+  "community": [],
+  "club": [],
+  "mentor": [],
+  "status": "Approved",
+  "attendance": [
+    {
+      "date": 1,
+      "month": "October",
+      "status": "H"
+    },
+    {
+      "date": 2,
+      "month": "October",
+      "status": "H"
+    },
+    {
+      "date": 1,
+      "month": "November",
+      "status": "A"
+    },
+    {
+      "date": 2,
+      "month": "November",
+      "status": "H"
+    },
+    {
+      "date": 1,
+      "month": "December",
+      "status": "P"
+    },
+    {
+      "date": 2,
+      "month": "December",
+      "status": "P"
+    },
+    {
+      "date": 3,
+      "month": "December",
+      "status": "P"
+    },
+    {
+      "date": 4,
+      "month": "December",
+      "status": "P"
+    },
+    {
+      "date": 5,
+      "month": "December",
+      "status": "P"
+    },
+    {
+      "date": 1,
+      "month": "January",
+      "status": "P"
+    },
+    {
+      "date": 2,
+      "month": "January",
+      "status": "P"
+    },
+    {
+      "date": 1,
+      "month": "February",
+      "status": "H"
+    },
+    {
+      "date": 2,
+      "month": "February",
+      "status": "P"
+    },
+    {
+      "date": 3,
+      "month": "February",
+      "status": "P"
+    },
+    {
+      "date": 4,
+      "month": "February",
+      "status": "H"
+    }
+  ],
+  "certificates": [
+    {
+      "name": "English Olympiad",
+      "type": "C",
+      "subject": "Social Science",
+      "date": "2025-6-16"
+    },
+    {
+      "name": "Math Genius",
+      "type": "B",
+      "subject": "Science",
+      "date": "2025-4-17"
+    },
+    {
+      "name": "English Olympiad",
+      "type": "B",
+      "subject": "English",
+      "date": "2025-12-6"
+    },
+    {
+      "name": "Science Fair",
+      "type": "B",
+      "subject": "Mathmatics",
+      "date": "2025-6-9"
+    },
+    {
+      "name": "Science Fair",
+      "type": "A",
+      "subject": "English",
+      "date": "2025-9-1"
+    }
+  ],
+  "awards": [
+    {
+      "name": "Cricket Champion",
+      "field": "Technology",
+      "date": "2025-6-4"
+    },
+    {
+      "name": "Clean Campus",
+      "field": "Technology",
+      "date": "2025-3-3"
+    },
+    {
+      "name": "Football Winner",
+      "field": "Technology",
+      "date": "2025-9-18"
+    },
+    {
+      "name": "Science Fair",
+      "field": "Nature",
+      "date": "2025-10-18"
+    }
+  ],
+  "marks": [
+    {
+      "subject": "English",
+      "marks_obtained": 73,
+      "total_marks": 100,
+      "type": "Unit III",
+      "percentage": 73
+    },
+    {
+      "subject": "English",
+      "marks_obtained": 84,
+      "total_marks": 100,
+      "type": "Unit II",
+      "percentage": 84
+    },
+    {
+      "subject": "English",
+      "marks_obtained": 80,
+      "total_marks": 100,
+      "type": "Final Year",
+      "percentage": 80
+    },
+    {
+      "subject": "Hindi",
+      "marks_obtained": 96,
+      "total_marks": 100,
+      "type": "Half Semester",
+      "percentage": 96
+    },
+    {
+      "subject": "Hindi",
+      "marks_obtained": 94,
+      "total_marks": 100,
+      "type": "Unit II",
+      "percentage": 94
+    },
+    {
+      "subject": "Hindi",
+      "marks_obtained": 69,
+      "total_marks": 100,
+      "type": "Unit II",
+      "percentage": 69
+    },
+    {
+      "subject": "Mathmatics",
+      "marks_obtained": 63,
+      "total_marks": 100,
+      "type": "Half Semester",
+      "percentage": 63
+    },
+    {
+      "subject": "Mathmatics",
+      "marks_obtained": 71,
+      "total_marks": 100,
+      "type": "Unit II",
+      "percentage": 71
+    },
+    {
+      "subject": "Mathmatics",
+      "marks_obtained": 87,
+      "total_marks": 100,
+      "type": "Unit III",
+      "percentage": 87
+    },
+    {
+      "subject": "Science",
+      "marks_obtained": 71,
+      "total_marks": 100,
+      "type": "Unit I",
+      "percentage": 71
+    },
+    {
+      "subject": "Science",
+      "marks_obtained": 95,
+      "total_marks": 100,
+      "type": "Final Year",
+      "percentage": 95
+    },
+    {
+      "subject": "Science",
+      "marks_obtained": 80,
+      "total_marks": 100,
+      "type": "Unit I",
+      "percentage": 80
+    },
+    {
+      "subject": "Social Science",
+      "marks_obtained": 65,
+      "total_marks": 100,
+      "type": "Half Semester",
+      "percentage": 65
+    },
+    {
+      "subject": "Social Science",
+      "marks_obtained": 99,
+      "total_marks": 100,
+      "type": "Unit II",
+      "percentage": 99
+    },
+    {
+      "subject": "Social Science",
+      "marks_obtained": 66,
+      "total_marks": 100,
+      "type": "Half Semester",
+      "percentage": 66
+    },
+    {
+      "subject": "Computer",
+      "marks_obtained": 76,
+      "total_marks": 100,
+      "type": "Unit II",
+      "percentage": 76
+    },
+    {
+      "subject": "Computer",
+      "marks_obtained": 68,
+      "total_marks": 100,
+      "type": "Unit I",
+      "percentage": 68
+    },
+    {
+      "subject": "Computer",
+      "marks_obtained": 77,
+      "total_marks": 100,
+      "type": "Final Year",
+      "percentage": 77
+    }
+  ]
+},
+{
+  "_id": "70000000000000000000015",
+  "username": "AdityaSaxena",
+  "role": "Student",
+  "firstname": "Aditya",
+  "lastname": "Saxena",
+  "password": "$2b$10$XXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXX",
+  "email": "aditya15@student.com",
+  "mobile": "9000000015",
+  "gender": "female",
+  "school": 474269,
+  "class": "IX",
+  "section": "D",
+  "community": [],
+  "club": [],
+  "mentor": [],
+  "status": "Approved",
+  "attendance": [
+    {
+      "date": 1,
+      "month": "October",
+      "status": "A"
+    },
+    {
+      "date": 2,
+      "month": "October",
+      "status": "A"
+    },
+    {
+      "date": 3,
+      "month": "October",
+      "status": "A"
+    },
+    {
+      "date": 4,
+      "month": "October",
+      "status": "A"
+    },
+    {
+      "date": 5,
+      "month": "October",
+      "status": "A"
+    },
+    {
+      "date": 1,
+      "month": "November",
+      "status": "A"
+    },
+    {
+      "date": 2,
+      "month": "November",
+      "status": "P"
+    },
+    {
+      "date": 3,
+      "month": "November",
+      "status": "A"
+    },
+    {
+      "date": 4,
+      "month": "November",
+      "status": "P"
+    },
+    {
+      "date": 1,
+      "month": "December",
+      "status": "H"
+    },
+    {
+      "date": 2,
+      "month": "December",
+      "status": "A"
+    },
+    {
+      "date": 3,
+      "month": "December",
+      "status": "A"
+    },
+    {
+      "date": 1,
+      "month": "January",
+      "status": "H"
+    },
+    {
+      "date": 2,
+      "month": "January",
+      "status": "P"
+    },
+    {
+      "date": 1,
+      "month": "February",
+      "status": "H"
+    },
+    {
+      "date": 2,
+      "month": "February",
+      "status": "P"
+    },
+    {
+      "date": 3,
+      "month": "February",
+      "status": "P"
+    },
+    {
+      "date": 4,
+      "month": "February",
+      "status": "P"
+    }
+  ],
+  "certificates": [
+    {
+      "name": "Math Genius",
+      "type": "A",
+      "subject": "Science",
+      "date": "2025-1-10"
+    },
+    {
+      "name": "Social Project",
+      "type": "A",
+      "subject": "English",
+      "date": "2025-8-5"
+    },
+    {
+      "name": "English Olympiad",
+      "type": "B",
+      "subject": "Social Science",
+      "date": "2025-11-19"
+    },
+    {
+      "name": "English Olympiad",
+      "type": "B",
+      "subject": "Hindi",
+      "date": "2025-10-12"
+    },
+    {
+      "name": "Math Genius",
+      "type": "B",
+      "subject": "Mathmatics",
+      "date": "2025-12-14"
+    }
+  ],
+  "awards": [
+    {
+      "name": "Science Fair",
+      "field": "Nature",
+      "date": "2025-11-22"
+    },
+    {
+      "name": "Tree Plantation Drive",
+      "field": "Technology",
+      "date": "2025-11-6"
+    },
+    {
+      "name": "Tree Plantation Drive",
+      "field": "Technology",
+      "date": "2025-11-13"
+    },
+    {
+      "name": "Robotics Expo",
+      "field": "Nature",
+      "date": "2025-8-24"
+    }
+  ],
+  "marks": [
+    {
+      "subject": "English",
+      "marks_obtained": 50,
+      "total_marks": 100,
+      "type": "Unit II",
+      "percentage": 50
+    },
+    {
+      "subject": "English",
+      "marks_obtained": 66,
+      "total_marks": 100,
+      "type": "Unit III",
+      "percentage": 66
+    },
+    {
+      "subject": "English",
+      "marks_obtained": 68,
+      "total_marks": 100,
+      "type": "Final Year",
+      "percentage": 68
+    },
+    {
+      "subject": "Hindi",
+      "marks_obtained": 96,
+      "total_marks": 100,
+      "type": "Unit III",
+      "percentage": 96
+    },
+    {
+      "subject": "Hindi",
+      "marks_obtained": 54,
+      "total_marks": 100,
+      "type": "Final Year",
+      "percentage": 54
+    },
+    {
+      "subject": "Hindi",
+      "marks_obtained": 73,
+      "total_marks": 100,
+      "type": "Unit II",
+      "percentage": 73
+    },
+    {
+      "subject": "Mathmatics",
+      "marks_obtained": 54,
+      "total_marks": 100,
+      "type": "Half Semester",
+      "percentage": 54
+    },
+    {
+      "subject": "Mathmatics",
+      "marks_obtained": 63,
+      "total_marks": 100,
+      "type": "Unit II",
+      "percentage": 63
+    },
+    {
+      "subject": "Mathmatics",
+      "marks_obtained": 85,
+      "total_marks": 100,
+      "type": "Unit I",
+      "percentage": 85
+    },
+    {
+      "subject": "Science",
+      "marks_obtained": 84,
+      "total_marks": 100,
+      "type": "Unit II",
+      "percentage": 84
+    },
+    {
+      "subject": "Science",
+      "marks_obtained": 52,
+      "total_marks": 100,
+      "type": "Half Semester",
+      "percentage": 52
+    },
+    {
+      "subject": "Science",
+      "marks_obtained": 59,
+      "total_marks": 100,
+      "type": "Final Year",
+      "percentage": 59
+    },
+    {
+      "subject": "Social Science",
+      "marks_obtained": 65,
+      "total_marks": 100,
+      "type": "Unit I",
+      "percentage": 65
+    },
+    {
+      "subject": "Social Science",
+      "marks_obtained": 50,
+      "total_marks": 100,
+      "type": "Unit III",
+      "percentage": 50
+    },
+    {
+      "subject": "Social Science",
+      "marks_obtained": 98,
+      "total_marks": 100,
+      "type": "Final Year",
+      "percentage": 98
+    },
+    {
+      "subject": "Computer",
+      "marks_obtained": 61,
+      "total_marks": 100,
+      "type": "Unit II",
+      "percentage": 61
+    },
+    {
+      "subject": "Computer",
+      "marks_obtained": 61,
+      "total_marks": 100,
+      "type": "Final Year",
+      "percentage": 61
+    },
+    {
+      "subject": "Computer",
+      "marks_obtained": 79,
+      "total_marks": 100,
+      "type": "Final Year",
+      "percentage": 79
+    }
+  ]
+},
+{
+  "_id": "70000000000000000000016",
+  "username": "SanyaKhan",
+  "role": "Student",
+  "firstname": "Sanya",
+  "lastname": "Khan",
+  "password": "$2b$10$XXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXX",
+  "email": "sanya16@student.com",
+  "mobile": "9000000016",
+  "gender": "female",
+  "school": 584118,
+  "class": "X",
+  "section": "C",
+  "community": [],
+  "club": [],
+  "mentor": [],
+  "status": "Approved",
+  "attendance": [
+    {
+      "date": 1,
+      "month": "October",
+      "status": "P"
+    },
+    {
+      "date": 2,
+      "month": "October",
+      "status": "A"
+    },
+    {
+      "date": 3,
+      "month": "October",
+      "status": "A"
+    },
+    {
+      "date": 4,
+      "month": "October",
+      "status": "P"
+    },
+    {
+      "date": 5,
+      "month": "October",
+      "status": "A"
+    },
+    {
+      "date": 1,
+      "month": "November",
+      "status": "P"
+    },
+    {
+      "date": 2,
+      "month": "November",
+      "status": "P"
+    },
+    {
+      "date": 1,
+      "month": "December",
+      "status": "H"
+    },
+    {
+      "date": 2,
+      "month": "December",
+      "status": "P"
+    },
+    {
+      "date": 1,
+      "month": "January",
+      "status": "A"
+    },
+    {
+      "date": 2,
+      "month": "January",
+      "status": "P"
+    },
+    {
+      "date": 3,
+      "month": "January",
+      "status": "A"
+    },
+    {
+      "date": 1,
+      "month": "February",
+      "status": "H"
+    },
+    {
+      "date": 2,
+      "month": "February",
+      "status": "P"
+    },
+    {
+      "date": 3,
+      "month": "February",
+      "status": "H"
+    },
+    {
+      "date": 4,
+      "month": "February",
+      "status": "H"
+    },
+    {
+      "date": 5,
+      "month": "February",
+      "status": "P"
+    }
+  ],
+  "certificates": [
+    {
+      "name": "Social Project",
+      "type": "C",
+      "subject": "Mathmatics",
+      "date": "2025-6-24"
+    },
+    {
+      "name": "English Olympiad",
+      "type": "B",
+      "subject": "Computer",
+      "date": "2025-1-9"
+    },
+    {
+      "name": "Computer Workshop",
+      "type": "C",
+      "subject": "Social Science",
+      "date": "2025-9-15"
+    },
+    {
+      "name": "Science Fair",
+      "type": "B",
+      "subject": "Computer",
+      "date": "2025-3-3"
+    },
+    {
+      "name": "English Olympiad",
+      "type": "B",
+      "subject": "Hindi",
+      "date": "2025-10-2"
+    }
+  ],
+  "awards": [
+    {
+      "name": "Science Fair",
+      "field": "Sports",
+      "date": "2025-9-18"
+    },
+    {
+      "name": "Clean Campus",
+      "field": "Nature",
+      "date": "2025-7-2"
+    },
+    {
+      "name": "Science Fair",
+      "field": "Nature",
+      "date": "2025-7-28"
+    },
+    {
+      "name": "Robotics Expo",
+      "field": "Sports",
+      "date": "2025-7-22"
+    }
+  ],
+  "marks": [
+    {
+      "subject": "English",
+      "marks_obtained": 51,
+      "total_marks": 100,
+      "type": "Unit III",
+      "percentage": 51
+    },
+    {
+      "subject": "English",
+      "marks_obtained": 88,
+      "total_marks": 100,
+      "type": "Half Semester",
+      "percentage": 88
+    },
+    {
+      "subject": "English",
+      "marks_obtained": 98,
+      "total_marks": 100,
+      "type": "Final Year",
+      "percentage": 98
+    },
+    {
+      "subject": "Hindi",
+      "marks_obtained": 81,
+      "total_marks": 100,
+      "type": "Unit II",
+      "percentage": 81
+    },
+    {
+      "subject": "Hindi",
+      "marks_obtained": 95,
+      "total_marks": 100,
+      "type": "Final Year",
+      "percentage": 95
+    },
+    {
+      "subject": "Hindi",
+      "marks_obtained": 96,
+      "total_marks": 100,
+      "type": "Half Semester",
+      "percentage": 96
+    },
+    {
+      "subject": "Mathmatics",
+      "marks_obtained": 51,
+      "total_marks": 100,
+      "type": "Half Semester",
+      "percentage": 51
+    },
+    {
+      "subject": "Mathmatics",
+      "marks_obtained": 88,
+      "total_marks": 100,
+      "type": "Final Year",
+      "percentage": 88
+    },
+    {
+      "subject": "Mathmatics",
+      "marks_obtained": 97,
+      "total_marks": 100,
+      "type": "Final Year",
+      "percentage": 97
+    },
+    {
+      "subject": "Science",
+      "marks_obtained": 71,
+      "total_marks": 100,
+      "type": "Half Semester",
+      "percentage": 71
+    },
+    {
+      "subject": "Science",
+      "marks_obtained": 75,
+      "total_marks": 100,
+      "type": "Half Semester",
+      "percentage": 75
+    },
+    {
+      "subject": "Science",
+      "marks_obtained": 65,
+      "total_marks": 100,
+      "type": "Final Year",
+      "percentage": 65
+    },
+    {
+      "subject": "Social Science",
+      "marks_obtained": 84,
+      "total_marks": 100,
+      "type": "Unit II",
+      "percentage": 84
+    },
+    {
+      "subject": "Social Science",
+      "marks_obtained": 94,
+      "total_marks": 100,
+      "type": "Unit III",
+      "percentage": 94
+    },
+    {
+      "subject": "Social Science",
+      "marks_obtained": 65,
+      "total_marks": 100,
+      "type": "Unit II",
+      "percentage": 65
+    },
+    {
+      "subject": "Computer",
+      "marks_obtained": 58,
+      "total_marks": 100,
+      "type": "Half Semester",
+      "percentage": 58
+    },
+    {
+      "subject": "Computer",
+      "marks_obtained": 76,
+      "total_marks": 100,
+      "type": "Unit I",
+      "percentage": 76
+    },
+    {
+      "subject": "Computer",
+      "marks_obtained": 58,
+      "total_marks": 100,
+      "type": "Unit I",
+      "percentage": 58
+    }
+  ]
+},
+{
+  "_id": "70000000000000000000017",
+  "username": "DevRoy",
+  "role": "Student",
+  "firstname": "Dev",
+  "lastname": "Roy",
+  "password": "$2b$10$XXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXX",
+  "email": "dev17@student.com",
+  "mobile": "9000000017",
+  "gender": "male",
+  "school": 474269,
+  "class": "X",
+  "section": "D",
+  "community": [],
+  "club": [],
+  "mentor": [],
+  "status": "Approved",
+  "attendance": [
+    {
+      "date": 1,
+      "month": "October",
+      "status": "H"
+    },
+    {
+      "date": 2,
+      "month": "October",
+      "status": "P"
+    },
+    {
+      "date": 3,
+      "month": "October",
+      "status": "H"
+    },
+    {
+      "date": 4,
+      "month": "October",
+      "status": "H"
+    },
+    {
+      "date": 1,
+      "month": "November",
+      "status": "A"
+    },
+    {
+      "date": 2,
+      "month": "November",
+      "status": "A"
+    },
+    {
+      "date": 3,
+      "month": "November",
+      "status": "H"
+    },
+    {
+      "date": 4,
+      "month": "November",
+      "status": "P"
+    },
+    {
+      "date": 5,
+      "month": "November",
+      "status": "H"
+    },
+    {
+      "date": 1,
+      "month": "December",
+      "status": "P"
+    },
+    {
+      "date": 2,
+      "month": "December",
+      "status": "H"
+    },
+    {
+      "date": 3,
+      "month": "December",
+      "status": "P"
+    },
+    {
+      "date": 4,
+      "month": "December",
+      "status": "H"
+    },
+    {
+      "date": 1,
+      "month": "January",
+      "status": "A"
+    },
+    {
+      "date": 2,
+      "month": "January",
+      "status": "P"
+    },
+    {
+      "date": 3,
+      "month": "January",
+      "status": "H"
+    },
+    {
+      "date": 1,
+      "month": "February",
+      "status": "A"
+    },
+    {
+      "date": 2,
+      "month": "February",
+      "status": "A"
+    },
+    {
+      "date": 3,
+      "month": "February",
+      "status": "P"
+    }
+  ],
+  "certificates": [
+    {
+      "name": "English Olympiad",
+      "type": "C",
+      "subject": "Hindi",
+      "date": "2025-6-16"
+    },
+    {
+      "name": "Computer Workshop",
+      "type": "B",
+      "subject": "Hindi",
+      "date": "2025-8-12"
+    },
+    {
+      "name": "Social Project",
+      "type": "C",
+      "subject": "Science",
+      "date": "2025-12-18"
+    },
+    {
+      "name": "Social Project",
+      "type": "C",
+      "subject": "Computer",
+      "date": "2025-5-19"
+    },
+    {
+      "name": "English Olympiad",
+      "type": "C",
+      "subject": "Science",
+      "date": "2025-6-8"
+    }
+  ],
+  "awards": [
+    {
+      "name": "Tech Innovation",
+      "field": "Technology",
+      "date": "2025-9-25"
+    },
+    {
+      "name": "Football Winner",
+      "field": "Technology",
+      "date": "2025-7-12"
+    },
+    {
+      "name": "Tech Innovation",
+      "field": "Technology",
+      "date": "2025-8-26"
+    },
+    {
+      "name": "Clean Campus",
+      "field": "Sports",
+      "date": "2025-4-23"
+    }
+  ],
+  "marks": [
+    {
+      "subject": "English",
+      "marks_obtained": 75,
+      "total_marks": 100,
+      "type": "Half Semester",
+      "percentage": 75
+    },
+    {
+      "subject": "English",
+      "marks_obtained": 54,
+      "total_marks": 100,
+      "type": "Half Semester",
+      "percentage": 54
+    },
+    {
+      "subject": "English",
+      "marks_obtained": 53,
+      "total_marks": 100,
+      "type": "Half Semester",
+      "percentage": 53
+    },
+    {
+      "subject": "Hindi",
+      "marks_obtained": 80,
+      "total_marks": 100,
+      "type": "Unit I",
+      "percentage": 80
+    },
+    {
+      "subject": "Hindi",
+      "marks_obtained": 52,
+      "total_marks": 100,
+      "type": "Final Year",
+      "percentage": 52
+    },
+    {
+      "subject": "Hindi",
+      "marks_obtained": 77,
+      "total_marks": 100,
+      "type": "Final Year",
+      "percentage": 77
+    },
+    {
+      "subject": "Mathmatics",
+      "marks_obtained": 88,
+      "total_marks": 100,
+      "type": "Final Year",
+      "percentage": 88
+    },
+    {
+      "subject": "Mathmatics",
+      "marks_obtained": 78,
+      "total_marks": 100,
+      "type": "Unit III",
+      "percentage": 78
+    },
+    {
+      "subject": "Mathmatics",
+      "marks_obtained": 66,
+      "total_marks": 100,
+      "type": "Unit III",
+      "percentage": 66
+    },
+    {
+      "subject": "Science",
+      "marks_obtained": 50,
+      "total_marks": 100,
+      "type": "Half Semester",
+      "percentage": 50
+    },
+    {
+      "subject": "Science",
+      "marks_obtained": 66,
+      "total_marks": 100,
+      "type": "Unit II",
+      "percentage": 66
+    },
+    {
+      "subject": "Science",
+      "marks_obtained": 99,
+      "total_marks": 100,
+      "type": "Unit I",
+      "percentage": 99
+    },
+    {
+      "subject": "Social Science",
+      "marks_obtained": 81,
+      "total_marks": 100,
+      "type": "Unit III",
+      "percentage": 81
+    },
+    {
+      "subject": "Social Science",
+      "marks_obtained": 75,
+      "total_marks": 100,
+      "type": "Unit III",
+      "percentage": 75
+    },
+    {
+      "subject": "Social Science",
+      "marks_obtained": 62,
+      "total_marks": 100,
+      "type": "Half Semester",
+      "percentage": 62
+    },
+    {
+      "subject": "Computer",
+      "marks_obtained": 77,
+      "total_marks": 100,
+      "type": "Half Semester",
+      "percentage": 77
+    },
+    {
+      "subject": "Computer",
+      "marks_obtained": 87,
+      "total_marks": 100,
+      "type": "Half Semester",
+      "percentage": 87
+    },
+    {
+      "subject": "Computer",
+      "marks_obtained": 78,
+      "total_marks": 100,
+      "type": "Final Year",
+      "percentage": 78
+    }
+  ]
+},
+{
+  "_id": "70000000000000000000018",
+  "username": "MayaNair",
+  "role": "Student",
+  "firstname": "Maya",
+  "lastname": "Nair",
+  "password": "$2b$10$XXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXX",
+  "email": "maya18@student.com",
+  "mobile": "9000000018",
+  "gender": "female",
+  "school": 584118,
+  "class": "IX",
+  "section": "C",
+  "community": [],
+  "club": [],
+  "mentor": [],
+  "status": "Approved",
+  "attendance": [
+    {
+      "date": 1,
+      "month": "October",
+      "status": "A"
+    },
+    {
+      "date": 2,
+      "month": "October",
+      "status": "H"
+    },
+    {
+      "date": 3,
+      "month": "October",
+      "status": "A"
+    },
+    {
+      "date": 4,
+      "month": "October",
+      "status": "P"
+    },
+    {
+      "date": 1,
+      "month": "November",
+      "status": "P"
+    },
+    {
+      "date": 2,
+      "month": "November",
+      "status": "H"
+    },
+    {
+      "date": 1,
+      "month": "December",
+      "status": "P"
+    },
+    {
+      "date": 2,
+      "month": "December",
+      "status": "H"
+    },
+    {
+      "date": 1,
+      "month": "January",
+      "status": "A"
+    },
+    {
+      "date": 2,
+      "month": "January",
+      "status": "H"
+    },
+    {
+      "date": 3,
+      "month": "January",
+      "status": "H"
+    },
+    {
+      "date": 4,
+      "month": "January",
+      "status": "H"
+    },
+    {
+      "date": 5,
+      "month": "January",
+      "status": "A"
+    },
+    {
+      "date": 1,
+      "month": "February",
+      "status": "A"
+    },
+    {
+      "date": 2,
+      "month": "February",
+      "status": "H"
+    },
+    {
+      "date": 3,
+      "month": "February",
+      "status": "A"
+    },
+    {
+      "date": 4,
+      "month": "February",
+      "status": "H"
+    }
+  ],
+  "certificates": [
+    {
+      "name": "Science Fair",
+      "type": "B",
+      "subject": "Science",
+      "date": "2025-12-27"
+    },
+    {
+      "name": "Math Genius",
+      "type": "B",
+      "subject": "Hindi",
+      "date": "2025-5-25"
+    },
+    {
+      "name": "Social Project",
+      "type": "A",
+      "subject": "English",
+      "date": "2025-11-14"
+    },
+    {
+      "name": "Social Project",
+      "type": "C",
+      "subject": "Science",
+      "date": "2025-12-18"
+    },
+    {
+      "name": "Computer Workshop",
+      "type": "A",
+      "subject": "English",
+      "date": "2025-11-6"
+    }
+  ],
+  "awards": [
+    {
+      "name": "Tree Plantation Drive",
+      "field": "Sports",
+      "date": "2025-12-10"
+    },
+    {
+      "name": "Tree Plantation Drive",
+      "field": "Technology",
+      "date": "2025-12-21"
+    },
+    {
+      "name": "Tree Plantation Drive",
+      "field": "Technology",
+      "date": "2025-10-16"
+    },
+    {
+      "name": "Tree Plantation Drive",
+      "field": "Sports",
+      "date": "2025-12-9"
+    }
+  ],
+  "marks": [
+    {
+      "subject": "English",
+      "marks_obtained": 57,
+      "total_marks": 100,
+      "type": "Final Year",
+      "percentage": 57
+    },
+    {
+      "subject": "English",
+      "marks_obtained": 100,
+      "total_marks": 100,
+      "type": "Half Semester",
+      "percentage": 100
+    },
+    {
+      "subject": "English",
+      "marks_obtained": 90,
+      "total_marks": 100,
+      "type": "Unit II",
+      "percentage": 90
+    },
+    {
+      "subject": "Hindi",
+      "marks_obtained": 55,
+      "total_marks": 100,
+      "type": "Unit III",
+      "percentage": 55
+    },
+    {
+      "subject": "Hindi",
+      "marks_obtained": 89,
+      "total_marks": 100,
+      "type": "Unit III",
+      "percentage": 89
+    },
+    {
+      "subject": "Hindi",
+      "marks_obtained": 56,
+      "total_marks": 100,
+      "type": "Unit I",
+      "percentage": 56
+    },
+    {
+      "subject": "Mathmatics",
+      "marks_obtained": 82,
+      "total_marks": 100,
+      "type": "Unit II",
+      "percentage": 82
+    },
+    {
+      "subject": "Mathmatics",
+      "marks_obtained": 57,
+      "total_marks": 100,
+      "type": "Final Year",
+      "percentage": 57
+    },
+    {
+      "subject": "Mathmatics",
+      "marks_obtained": 68,
+      "total_marks": 100,
+      "type": "Final Year",
+      "percentage": 68
+    },
+    {
+      "subject": "Science",
+      "marks_obtained": 81,
+      "total_marks": 100,
+      "type": "Unit II",
+      "percentage": 81
+    },
+    {
+      "subject": "Science",
+      "marks_obtained": 62,
+      "total_marks": 100,
+      "type": "Final Year",
+      "percentage": 62
+    },
+    {
+      "subject": "Science",
+      "marks_obtained": 61,
+      "total_marks": 100,
+      "type": "Unit II",
+      "percentage": 61
+    },
+    {
+      "subject": "Social Science",
+      "marks_obtained": 87,
+      "total_marks": 100,
+      "type": "Half Semester",
+      "percentage": 87
+    },
+    {
+      "subject": "Social Science",
+      "marks_obtained": 74,
+      "total_marks": 100,
+      "type": "Final Year",
+      "percentage": 74
+    },
+    {
+      "subject": "Social Science",
+      "marks_obtained": 87,
+      "total_marks": 100,
+      "type": "Final Year",
+      "percentage": 87
+    },
+    {
+      "subject": "Computer",
+      "marks_obtained": 50,
+      "total_marks": 100,
+      "type": "Unit II",
+      "percentage": 50
+    },
+    {
+      "subject": "Computer",
+      "marks_obtained": 97,
+      "total_marks": 100,
+      "type": "Final Year",
+      "percentage": 97
+    },
+    {
+      "subject": "Computer",
+      "marks_obtained": 68,
+      "total_marks": 100,
+      "type": "Final Year",
+      "percentage": 68
+    }
+  ]
+},
+{
+  "_id": "70000000000000000000019",
+  "username": "SaiChoudhary",
+  "role": "Student",
+  "firstname": "Sai",
+  "lastname": "Choudhary",
+  "password": "$2b$10$XXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXX",
+  "email": "sai19@student.com",
+  "mobile": "9000000019",
+  "gender": "female",
+  "school": 584118,
+  "class": "X",
+  "section": "A",
+  "community": [],
+  "club": [],
+  "mentor": [],
+  "status": "Approved",
+  "attendance": [
+    {
+      "date": 1,
+      "month": "October",
+      "status": "A"
+    },
+    {
+      "date": 2,
+      "month": "October",
+      "status": "P"
+    },
+    {
+      "date": 3,
+      "month": "October",
+      "status": "A"
+    },
+    {
+      "date": 1,
+      "month": "November",
+      "status": "P"
+    },
+    {
+      "date": 2,
+      "month": "November",
+      "status": "P"
+    },
+    {
+      "date": 3,
+      "month": "November",
+      "status": "P"
+    },
+    {
+      "date": 4,
+      "month": "November",
+      "status": "A"
+    },
+    {
+      "date": 1,
+      "month": "December",
+      "status": "P"
+    },
+    {
+      "date": 2,
+      "month": "December",
+      "status": "A"
+    },
+    {
+      "date": 3,
+      "month": "December",
+      "status": "P"
+    },
+    {
+      "date": 4,
+      "month": "December",
+      "status": "H"
+    },
+    {
+      "date": 5,
+      "month": "December",
+      "status": "P"
+    },
+    {
+      "date": 1,
+      "month": "January",
+      "status": "P"
+    },
+    {
+      "date": 2,
+      "month": "January",
+      "status": "P"
+    },
+    {
+      "date": 1,
+      "month": "February",
+      "status": "A"
+    },
+    {
+      "date": 2,
+      "month": "February",
+      "status": "H"
+    },
+    {
+      "date": 3,
+      "month": "February",
+      "status": "H"
+    },
+    {
+      "date": 4,
+      "month": "February",
+      "status": "A"
+    }
+  ],
+  "certificates": [
+    {
+      "name": "Social Project",
+      "type": "B",
+      "subject": "English",
+      "date": "2025-6-12"
+    },
+    {
+      "name": "Social Project",
+      "type": "B",
+      "subject": "English",
+      "date": "2025-11-28"
+    },
+    {
+      "name": "Computer Workshop",
+      "type": "C",
+      "subject": "Computer",
+      "date": "2025-9-4"
+    },
+    {
+      "name": "Science Fair",
+      "type": "A",
+      "subject": "Social Science",
+      "date": "2025-6-2"
+    },
+    {
+      "name": "Math Genius",
+      "type": "C",
+      "subject": "Social Science",
+      "date": "2025-8-16"
+    }
+  ],
+  "awards": [
+    {
+      "name": "Robotics Expo",
+      "field": "Sports",
+      "date": "2025-11-13"
+    },
+    {
+      "name": "Tree Plantation Drive",
+      "field": "Technology",
+      "date": "2025-1-25"
+    },
+    {
+      "name": "Clean Campus",
+      "field": "Technology",
+      "date": "2025-5-6"
+    },
+    {
+      "name": "Robotics Expo",
+      "field": "Sports",
+      "date": "2025-5-23"
+    }
+  ],
+  "marks": [
+    {
+      "subject": "English",
+      "marks_obtained": 61,
+      "total_marks": 100,
+      "type": "Unit III",
+      "percentage": 61
+    },
+    {
+      "subject": "English",
+      "marks_obtained": 57,
+      "total_marks": 100,
+      "type": "Half Semester",
+      "percentage": 57
+    },
+    {
+      "subject": "English",
+      "marks_obtained": 73,
+      "total_marks": 100,
+      "type": "Half Semester",
+      "percentage": 73
+    },
+    {
+      "subject": "Hindi",
+      "marks_obtained": 75,
+      "total_marks": 100,
+      "type": "Final Year",
+      "percentage": 75
+    },
+    {
+      "subject": "Hindi",
+      "marks_obtained": 82,
+      "total_marks": 100,
+      "type": "Unit I",
+      "percentage": 82
+    },
+    {
+      "subject": "Hindi",
+      "marks_obtained": 80,
+      "total_marks": 100,
+      "type": "Unit I",
+      "percentage": 80
+    },
+    {
+      "subject": "Mathmatics",
+      "marks_obtained": 92,
+      "total_marks": 100,
+      "type": "Final Year",
+      "percentage": 92
+    },
+    {
+      "subject": "Mathmatics",
+      "marks_obtained": 50,
+      "total_marks": 100,
+      "type": "Half Semester",
+      "percentage": 50
+    },
+    {
+      "subject": "Mathmatics",
+      "marks_obtained": 90,
+      "total_marks": 100,
+      "type": "Half Semester",
+      "percentage": 90
+    },
+    {
+      "subject": "Science",
+      "marks_obtained": 55,
+      "total_marks": 100,
+      "type": "Half Semester",
+      "percentage": 55
+    },
+    {
+      "subject": "Science",
+      "marks_obtained": 58,
+      "total_marks": 100,
+      "type": "Unit I",
+      "percentage": 58
+    },
+    {
+      "subject": "Science",
+      "marks_obtained": 53,
+      "total_marks": 100,
+      "type": "Unit I",
+      "percentage": 53
+    },
+    {
+      "subject": "Social Science",
+      "marks_obtained": 79,
+      "total_marks": 100,
+      "type": "Unit III",
+      "percentage": 79
+    },
+    {
+      "subject": "Social Science",
+      "marks_obtained": 97,
+      "total_marks": 100,
+      "type": "Unit I",
+      "percentage": 97
+    },
+    {
+      "subject": "Social Science",
+      "marks_obtained": 77,
+      "total_marks": 100,
+      "type": "Unit I",
+      "percentage": 77
+    },
+    {
+      "subject": "Computer",
+      "marks_obtained": 64,
+      "total_marks": 100,
+      "type": "Final Year",
+      "percentage": 64
+    },
+    {
+      "subject": "Computer",
+      "marks_obtained": 88,
+      "total_marks": 100,
+      "type": "Final Year",
+      "percentage": 88
+    },
+    {
+      "subject": "Computer",
+      "marks_obtained": 85,
+      "total_marks": 100,
+      "type": "Unit I",
+      "percentage": 85
+    }
+  ]
+},
+{
+  "_id": "70000000000000000000020",
+  "username": "KiaraIyer",
+  "role": "Student",
+  "firstname": "Kiara",
+  "lastname": "Iyer",
+  "password": "$2b$10$XXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXX",
+  "email": "kiara20@student.com",
+  "mobile": "9000000020",
+  "gender": "male",
+  "school": 263246,
+  "class": "IX",
+  "section": "B",
+  "community": [],
+  "club": [],
+  "mentor": [],
+  "status": "Approved",
+  "attendance": [
+    {
+      "date": 1,
+      "month": "October",
+      "status": "H"
+    },
+    {
+      "date": 2,
+      "month": "October",
+      "status": "P"
+    },
+    {
+      "date": 3,
+      "month": "October",
+      "status": "H"
+    },
+    {
+      "date": 4,
+      "month": "October",
+      "status": "A"
+    },
+    {
+      "date": 1,
+      "month": "November",
+      "status": "H"
+    },
+    {
+      "date": 2,
+      "month": "November",
+      "status": "H"
+    },
+    {
+      "date": 3,
+      "month": "November",
+      "status": "P"
+    },
+    {
+      "date": 4,
+      "month": "November",
+      "status": "P"
+    },
+    {
+      "date": 5,
+      "month": "November",
+      "status": "A"
+    },
+    {
+      "date": 1,
+      "month": "December",
+      "status": "P"
+    },
+    {
+      "date": 2,
+      "month": "December",
+      "status": "P"
+    },
+    {
+      "date": 3,
+      "month": "December",
+      "status": "A"
+    },
+    {
+      "date": 1,
+      "month": "January",
+      "status": "H"
+    },
+    {
+      "date": 2,
+      "month": "January",
+      "status": "P"
+    },
+    {
+      "date": 3,
+      "month": "January",
+      "status": "A"
+    },
+    {
+      "date": 4,
+      "month": "January",
+      "status": "H"
+    },
+    {
+      "date": 5,
+      "month": "January",
+      "status": "H"
+    },
+    {
+      "date": 1,
+      "month": "February",
+      "status": "A"
+    },
+    {
+      "date": 2,
+      "month": "February",
+      "status": "H"
+    },
+    {
+      "date": 3,
+      "month": "February",
+      "status": "P"
+    }
+  ],
+  "certificates": [
+    {
+      "name": "English Olympiad",
+      "type": "A",
+      "subject": "Computer",
+      "date": "2025-11-12"
+    },
+    {
+      "name": "English Olympiad",
+      "type": "C",
+      "subject": "Computer",
+      "date": "2025-4-3"
+    },
+    {
+      "name": "Computer Workshop",
+      "type": "A",
+      "subject": "English",
+      "date": "2025-5-16"
+    },
+    {
+      "name": "Computer Workshop",
+      "type": "B",
+      "subject": "Science",
+      "date": "2025-5-27"
+    },
+    {
+      "name": "English Olympiad",
+      "type": "B",
+      "subject": "Computer",
+      "date": "2025-11-8"
+    }
+  ],
+  "awards": [
+    {
+      "name": "Clean Campus",
+      "field": "Sports",
+      "date": "2025-8-14"
+    },
+    {
+      "name": "Football Winner",
+      "field": "Sports",
+      "date": "2025-3-28"
+    },
+    {
+      "name": "Clean Campus",
+      "field": "Sports",
+      "date": "2025-3-15"
+    },
+    {
+      "name": "Cricket Champion",
+      "field": "Nature",
+      "date": "2025-8-4"
+    }
+  ],
+  "marks": [
+    {
+      "subject": "English",
+      "marks_obtained": 73,
+      "total_marks": 100,
+      "type": "Final Year",
+      "percentage": 73
+    },
+    {
+      "subject": "English",
+      "marks_obtained": 88,
+      "total_marks": 100,
+      "type": "Unit I",
+      "percentage": 88
+    },
+    {
+      "subject": "English",
+      "marks_obtained": 74,
+      "total_marks": 100,
+      "type": "Unit III",
+      "percentage": 74
+    },
+    {
+      "subject": "Hindi",
+      "marks_obtained": 85,
+      "total_marks": 100,
+      "type": "Unit II",
+      "percentage": 85
+    },
+    {
+      "subject": "Hindi",
+      "marks_obtained": 77,
+      "total_marks": 100,
+      "type": "Half Semester",
+      "percentage": 77
+    },
+    {
+      "subject": "Hindi",
+      "marks_obtained": 53,
+      "total_marks": 100,
+      "type": "Half Semester",
+      "percentage": 53
+    },
+    {
+      "subject": "Mathmatics",
+      "marks_obtained": 75,
+      "total_marks": 100,
+      "type": "Unit III",
+      "percentage": 75
+    },
+    {
+      "subject": "Mathmatics",
+      "marks_obtained": 83,
+      "total_marks": 100,
+      "type": "Half Semester",
+      "percentage": 83
+    },
+    {
+      "subject": "Mathmatics",
+      "marks_obtained": 77,
+      "total_marks": 100,
+      "type": "Final Year",
+      "percentage": 77
+    },
+    {
+      "subject": "Science",
+      "marks_obtained": 51,
+      "total_marks": 100,
+      "type": "Unit I",
+      "percentage": 51
+    },
+    {
+      "subject": "Science",
+      "marks_obtained": 91,
+      "total_marks": 100,
+      "type": "Unit II",
+      "percentage": 91
+    },
+    {
+      "subject": "Science",
+      "marks_obtained": 61,
+      "total_marks": 100,
+      "type": "Unit I",
+      "percentage": 61
+    },
+    {
+      "subject": "Social Science",
+      "marks_obtained": 88,
+      "total_marks": 100,
+      "type": "Half Semester",
+      "percentage": 88
+    },
+    {
+      "subject": "Social Science",
+      "marks_obtained": 92,
+      "total_marks": 100,
+      "type": "Half Semester",
+      "percentage": 92
+    },
+    {
+      "subject": "Social Science",
+      "marks_obtained": 58,
+      "total_marks": 100,
+      "type": "Half Semester",
+      "percentage": 58
+    },
+    {
+      "subject": "Computer",
+      "marks_obtained": 88,
+      "total_marks": 100,
+      "type": "Unit II",
+      "percentage": 88
+    },
+    {
+      "subject": "Computer",
+      "marks_obtained": 82,
+      "total_marks": 100,
+      "type": "Unit II",
+      "percentage": 82
+    },
+    {
+      "subject": "Computer",
+      "marks_obtained": 59,
+      "total_marks": 100,
+      "type": "Unit I",
+      "percentage": 59
+    }
+  ]
+}]

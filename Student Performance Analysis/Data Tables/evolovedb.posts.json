@@ -1,0 +1,47 @@
+[{
+  "_id": {
+    "$oid": "6947a256356e2f4e26f40aba"
+  },
+  "postid": "0",
+  "email": "guptatushar1909@gmail.com",
+  "topic": "Maths",
+  "image": "https://res.cloudinary.com/duag0scpw/image/upload/v1766302294/oy6i9wnsw7vru6xbeqsl.jpg",
+  "description": "Maths Description.",
+  "likes": [
+    "guptatushar1909@gmail.com",
+    "blinderpeecky@gmail.com",
+    "emailtushar1910@gmail.com"
+  ],
+  "comments": [],
+  "share": [],
+  "createdAt": {
+    "$date": "2025-12-21T07:31:34.990Z"
+  },
+  "updatedAt": {
+    "$date": "2025-12-21T07:38:15.526Z"
+  },
+  "__v": 3
+},
+{
+  "_id": {
+    "$oid": "6947a34c356e2f4e26f40aee"
+  },
+  "postid": "01",
+  "email": "blinderpeecky@gmail.com",
+  "topic": "Maths",
+  "image": "https://res.cloudinary.com/duag0scpw/image/upload/v1766302539/fvp7nht6xoliw5tyw2kj.jpg",
+  "description": "Maths Topic",
+  "likes": [
+    "blinderpeecky@gmail.com",
+    "emailtushar1910@gmail.com"
+  ],
+  "comments": [],
+  "share": [],
+  "createdAt": {
+    "$date": "2025-12-21T07:35:40.138Z"
+  },
+  "updatedAt": {
+    "$date": "2025-12-21T07:38:17.380Z"
+  },
+  "__v": 2
+}]

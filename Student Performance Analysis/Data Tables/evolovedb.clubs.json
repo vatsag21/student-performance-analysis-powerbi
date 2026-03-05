@@ -1,0 +1,21 @@
+[{
+  "_id": {
+    "$oid": "6947a571356e2f4e26f40b54"
+  },
+  "id": "0",
+  "email": "guptatushar1909@gmail.com",
+  "name": "GK Club",
+  "image": "https://res.cloudinary.com/duag0scpw/image/upload/v1766303088/c36ti51ztwlc5h2sltf9.png",
+  "description": "General Knowledge",
+  "members": [
+    "guptatushar1909@gmail.com"
+  ],
+  "posts": [],
+  "createdAt": {
+    "$date": "2025-12-21T07:44:49.541Z"
+  },
+  "updatedAt": {
+    "$date": "2025-12-21T07:44:49.541Z"
+  },
+  "__v": 0
+}]

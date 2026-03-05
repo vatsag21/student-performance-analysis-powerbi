@@ -1,0 +1,128 @@
+[{
+  "_id": {
+    "$oid": "6862b542e6b8b58a755638b7"
+  },
+  "password": "$2b$10$mLa0nWy2q4BhpIbYfzZbHeeuuAV4gOcRiYNy/fU7RcGRITI2YMKqi",
+  "role": "admin",
+  "username": "admin123@gmail.com"
+},
+{
+  "_id": {
+    "$oid": "69479b23356e2f4e26f40a72"
+  },
+  "username": "474269",
+  "name": "Delhi Public School, Meerut Road",
+  "email": "dps@gmail.com",
+  "code": "20560",
+  "password": "$2b$10$Qo.b3ZZTQvXttwLUIR0vNuR8Es6Ysb60eYxLsVZqqaxziV.yMIKkS",
+  "status": "Active",
+  "role": "School",
+  "classes": [],
+  "createdAt": {
+    "$date": "2025-12-21T07:00:51.940Z"
+  },
+  "updatedAt": {
+    "$date": "2025-12-21T07:04:18.874Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "69479b40356e2f4e26f40a75"
+  },
+  "username": "584118",
+  "name": "Diwan Public School, Meerut Road",
+  "email": "diwan@gmail.com",
+  "code": "331030",
+  "password": "$2b$10$Q3jEixYjA.cCzmPIPuAAZ.xyBZHkoZOeTc9egwEMr4DayXnZc0sJa",
+  "status": "Active",
+  "role": "School",
+  "classes": [],
+  "createdAt": {
+    "$date": "2025-12-21T07:01:20.233Z"
+  },
+  "updatedAt": {
+    "$date": "2025-12-21T07:04:25.883Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "69479b7f356e2f4e26f40a78"
+  },
+  "username": "603986",
+  "name": "Lovely Public School, Nwe Layal Pur Delhi",
+  "email": "lovely@gmail.com",
+  "code": "201563",
+  "password": "$2b$10$CYQst7468aCg0aHo4NHnAe67.4AU9rmtpMl2dXaS2GzTatG5FSd7m",
+  "status": "Active",
+  "role": "School",
+  "classes": [],
+  "createdAt": {
+    "$date": "2025-12-21T07:02:23.798Z"
+  },
+  "updatedAt": {
+    "$date": "2026-01-13T17:47:26.925Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "696684c6356e2f4e26f40dfb"
+  },
+  "username": "467785",
+  "name": "Green Valley Public School",
+  "email": "green@gmail.com",
+  "code": "584118",
+  "password": "$2b$10$FXi9YscZmgKDn3QClq/lVOQ/yfO0ct.LUoVyOtIs92I.J6HhRK5lW",
+  "status": "Active",
+  "role": "School",
+  "classes": [],
+  "createdAt": {
+    "$date": "2026-01-13T17:45:42.702Z"
+  },
+  "updatedAt": {
+    "$date": "2026-01-13T17:47:32.960Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "696684e3356e2f4e26f40dfe"
+  },
+  "username": "263246",
+  "name": "Sunrise International School",
+  "email": "sun@gmail.com",
+  "code": "584119",
+  "password": "$2b$10$brBxFJolzcu..O0sb2pEr.yyBF0DWCKrW7ch5OYWFLSISA.qXtVU2",
+  "status": "Active",
+  "role": "School",
+  "classes": [],
+  "createdAt": {
+    "$date": "2026-01-13T17:46:11.388Z"
+  },
+  "updatedAt": {
+    "$date": "2026-01-13T17:47:36.115Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "696684f9356e2f4e26f40e01"
+  },
+  "username": "",
+  "name": "Delhi Modern Senior Secondary School",
+  "email": "modern@gmail.com",
+  "code": "584120",
+  "password": "$2b$10$Oxe8romizYJfjWXG.OP50.yQHJdoWQStN6csghloVCqA0I2LrxuHu",
+  "status": "Requested",
+  "role": "School",
+  "classes": [],
+  "createdAt": {
+    "$date": "2026-01-13T17:46:33.891Z"
+  },
+  "updatedAt": {
+    "$date": "2026-01-13T17:46:33.891Z"
+  },
+  "__v": 0
+}]
